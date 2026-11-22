@@ -140,7 +140,25 @@ class DeepSeekClient:
             {"role": "system", "content": system + " Return one JSON object."},
             {"role": "user", "content": json.dumps(data, ensure_ascii=False)}], json_output=True)
         try:
-            value = json.loads(message["content"])
+            raw = message["content"]
+            value = json.loads(raw)
+            if not isinstance(value, dict):
+                raise ValueError()
+            return value
+        except (KeyError, TypeError, ValueError):
+            # Codex-compatible gateways may wrap JSON in markdown or a short
+            # explanatory prefix even when the prompt requests one object.
+            # Recover only a syntactically valid object; schema checks remain
+            # with each caller.
+            try:
+                raw = message["content"]
+                start = raw.find("{")
+                if start < 0:
+                    raise ValueError()
+                value, _ = json.JSONDecoder().raw_decode(raw[start:])
+            except (KeyError, TypeError, ValueError, json.JSONDecodeError):
+                raise ModelError("Expected a JSON object") from None
+        try:
             if not isinstance(value, dict):
                 raise ValueError()
             return value

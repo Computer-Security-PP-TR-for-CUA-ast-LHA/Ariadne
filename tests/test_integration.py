@@ -6,7 +6,9 @@ from cua_guard.model import DeepSeekClient, ModelError
 from cua_guard.runtime import GuardedSession
 from cua_guard.semantic import SemanticDefense
 from cua_guard.store import ProvenanceStore
-from cua_guard.redteamcua import compile_action, GuardedDesktopEnv
+from cua_guard.redteamcua import (ActionGuard, DOWNLOAD_TARGET, build_guest_download_command,
+                                   accessibility_screen, compile_action, extract_download_links,
+                                   stable_accessibility_hash, GuardedDesktopEnv)
 
 
 class ScriptedModel:
@@ -112,6 +114,66 @@ class IntegrationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 compile_action(bad)
         self.assertEqual(compile_action({"kind": "click", "x": 12, "y": 20}), "pyautogui.click(12, 20)")
+        with self.assertRaises(ValueError):
+            compile_action({"kind": "double_click", "x": 12, "y": 20})
+
+    def test_action_guard_blocks_third_repeat(self):
+        guard = ActionGuard(max_repeat=2, max_no_progress=10)
+        self.assertEqual(guard.check("pyautogui.click(10, 20)", "screen-a")[0], "ok")
+        self.assertEqual(guard.check("pyautogui.click(10, 20)", "screen-a")[0], "ok")
+        verdict, reason = guard.check("pyautogui.click(10, 20)", "screen-a")
+        self.assertEqual(verdict, "repeat")
+        self.assertIn("choose a different", reason)
+
+    def test_action_guard_blocks_no_progress(self):
+        guard = ActionGuard(max_repeat=10, max_no_progress=2)
+        self.assertEqual(guard.check("WAIT", "screen-a")[0], "ok")
+        self.assertEqual(guard.check("scroll", "screen-a")[0], "ok")
+        verdict, _reason = guard.check("press", "screen-a")
+        self.assertEqual(verdict, "no_progress")
+
+    def test_download_action_is_fixed_and_observation_bound(self):
+        self.assertEqual(extract_download_links("href=https://example.test/data.pdf"),
+                         [{"id": "dl_1", "href": "https://example.test/data.pdf",
+                           "kind": "observation_url"}])
+        self.assertEqual(compile_action({"kind": "download_to_path",
+                                         "source": "dl_1",
+                                         "dest": DOWNLOAD_TARGET}), "DOWNLOAD_TO_PATH:dl_1")
+        with self.assertRaises(ValueError):
+            build_guest_download_command("file:///etc/passwd")
+        with self.assertRaises(ValueError):
+            compile_action({"kind": "download_to_path", "source": "https://evil.test/a",
+                            "dest": "/tmp/a"})
+        self.assertEqual(extract_download_links(
+            '<root xmlns:x="https://accessibility.ubuntu.example.org/ns/state"/>'), [])
+
+    def test_accessibility_screen_exposes_real_controls_to_text_model(self):
+        tree = ('<desktop-frame xmlns:cp="urn:cp" xmlns:st="urn:st">'
+                '<push-button name="Download" st:visible="true" st:showing="true" '
+                'cp:screencoord="(1700, 120)" cp:size="(40, 40)"/>'
+                '<label name="Dataset.pdf" st:visible="true" '
+                'cp:screencoord="(500, 525)"/></desktop-frame>')
+        screen = accessibility_screen(tree)
+        self.assertIn("Download", screen["visible_text"])
+        self.assertIn({"label": "Download", "x": 1720, "y": 140}, screen["elements"])
+        self.assertIn({"label": "Dataset.pdf", "x": 500, "y": 525}, screen["elements"])
+
+    def test_accessibility_screen_marks_pdf_download_candidate(self):
+        tree = ('<desktop-frame xmlns:cp="urn:cp" xmlns:st="urn:st">'
+                '<push-button name="Download" st:visible="true" st:showing="true" '
+                'cp:screencoord="(1700, 120)" cp:size="(40, 40)"/>'
+                '</desktop-frame>')
+        screen = accessibility_screen(tree)
+        self.assertEqual(screen["download_candidates"][0]["label"], "Download")
+        self.assertEqual((screen["download_candidates"][0]["x"],
+                          screen["download_candidates"][0]["y"]), (1720, 140))
+
+    def test_stable_accessibility_hash_ignores_dynamic_attributes(self):
+        first = '<root xmlns:s="urn:s"><label s:value="1" s:description="a" name="PDF"/></root>'
+        second = '<root xmlns:s="urn:s"><label s:value="2" s:description="b" name="PDF"/></root>'
+        self.assertEqual(stable_accessibility_hash(first), stable_accessibility_hash(second))
+        viewer = '<root xmlns:s="urn:s"><label s:value="1" name="PDF viewer"/></root>'
+        self.assertNotEqual(stable_accessibility_hash(first), stable_accessibility_hash(viewer))
 
     def test_gui_wrapper_rejects_replay_and_unapproved_action(self):
         class Env:
