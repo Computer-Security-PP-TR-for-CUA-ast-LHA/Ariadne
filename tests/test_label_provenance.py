@@ -1,5 +1,6 @@
 """The live label-to-graph adapter rejects omitted host writes and ID drift."""
 from pathlib import Path
+from dataclasses import replace
 from uuid import uuid4
 import unittest
 from unittest.mock import patch
@@ -64,6 +65,22 @@ class LabelProvenanceTests(unittest.TestCase):
         with self.assertRaises(RecoveryError) as caught:
             self.port.snapshot("case")
         self.assertEqual(caught.exception.code, "missing_host_write")
+
+    def test_recovery_committed_children_may_precede_parents_in_uuid_order(self):
+        parent = self.bridge.capture("session", "repaired_parent", "fact")
+        child = self.bridge.capture("session", "repaired_child", "fact", parents=(parent,))
+        records = self.labels.records()
+        by_id = {record.id: record for record in records}
+        # Recovery publishes all replacements in one revision. UUID order may
+        # present the child first even though its dependency is the parent.
+        committed = [record for record in records if record.id not in {parent, child}]
+        committed.extend([by_id[child], replace(by_id[parent],
+                                               created_revision=by_id[child].created_revision)])
+        with patch.object(self.labels, "records", return_value=tuple(committed)):
+            self.port.on_recovery_commit()
+            generated = [version for step in self.port.steps
+                         for version in step.generated_memory_ids]
+        self.assertLess(generated.index(memory_id(parent)), generated.index(memory_id(child)))
 
     def test_post_repair_graph_failure_suspends_scope(self):
         self.session.capture("email", "fact; INJECT")

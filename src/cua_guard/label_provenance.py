@@ -6,6 +6,7 @@ representation of those UUIDs, never a second version namespace.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from graphlib import TopologicalSorter
 
 from .provenance import ProvenanceRecorder, validate_graph
 from .recovery.contracts import RecoveryError
@@ -85,9 +86,15 @@ class LabelProvenancePort:
     def _sync_recovery_writes(self) -> None:
         # Recovery publishes versions through its own coordinator, not through
         # LabelSession.capture. Its committed ledger events are host evidence.
-        for record in self.bridge.labels.records():
-            if record.id not in self._written:
-                self.on_capture(record.id, record.artifact, record.parents)
+        pending = {record.id: record for record in self.bridge.labels.records()
+                   if record.id not in self._written}
+        # One repair commit can publish parents and children at the same
+        # revision. Their UUID order must not become the graph's time order.
+        dependencies = {node_id: tuple(parent for parent in record.parents if parent in pending)
+                        for node_id, record in pending.items()}
+        for node_id in TopologicalSorter(dependencies).static_order():
+            record = pending[node_id]
+            self.on_capture(record.id, record.artifact, record.parents)
 
     def on_recovery_commit(self) -> None:
         self._sync_recovery_writes()
