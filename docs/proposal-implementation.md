@@ -1,5 +1,7 @@
 # Proposal 范围实现与运行
 
+本文为 2026-10-15 原型阶段记录；环境、28 项测试、API key 未配置等描述均属于当时快照。当前源码新增 download_to_path schema、本地 AT-SPI 和 ActionGuard，但下载执行尚有分发缺陷；最新状态以[主线审计](audits/main-20261201.md)为准。
+
 日期：2026-10-15。名称 Ariadne，Private 仓库。只落实 Proposal_Revised 的持久标签、依赖图、污染定位、定向修复与实验适配；不实现额外 novelty 方案。
 
 ## 已实现的路径

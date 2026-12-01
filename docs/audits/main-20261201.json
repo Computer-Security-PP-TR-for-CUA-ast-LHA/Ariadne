@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "692b73daf486fc8cac80ceff6240c8d9b133d06d",
+  "previous_local_main": "b7c3d83",
+  "scope": "Documentation and offline code/evidence audit; no runtime code changes",
+  "python": "3.13.5",
+  "platform": "Windows",
+  "test_command": "python -m unittest discover -s tests -q",
+  "tests": {
+    "run": 161,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 94.644
+  },
+  "upstream": {
+    "srr": "d7bcb32740156cb985fae0ee93caba35ee45e67e",
+    "tma": "cf3c9a4ca9f0478000d6aa26eb268b875232d34b"
+  },
+  "demos": {
+    "cua_guard.demo": "passed",
+    "cua_guard.recovery.demo": "ready",
+    "model_calls": 0
+  },
+  "offline_probes": {
+    "download_dispatch": {
+      "raw_step_received": "DOWNLOAD_TO_PATH:dl_1",
+      "download_calls": 0
+    },
+    "null_json_content": {
+      "exception": "AttributeError"
+    }
+  },
+  "initial_environment_failure": {
+    "environment": "project .venv",
+    "reason": "langgraph missing",
+    "tests_discovered": 50,
+    "import_errors": 9
+  },
+  "limitations": [
+    "No live model or GUI rerun",
+    "Historical E: raw trajectories not independently inspected",
+    "Existing test suite does not cover all audit findings"
+  ],
+  "sha256": {
+    "src/cua_guard/redteamcua.py": "8ea0a628edd5a28880c19c5fb85af5e6e37e5bd4247b06d7c96e0e22aab89685",
+    "src/cua_guard/model.py": "db4db99cc78c160f31a72740987352368d0f75f46fd9e11063ff9edc230af16f",
+    "src/cua_guard/label_provenance.py": "a581d1e15c55f496a0c5e2e154e7d9f48bf97a74ff5f0f6316b5f53c64d8f1fb",
+    "tests/test_integration.py": "6ec8d2fe2bf770242c527b52665796842c7285d2639298e31c7c325c418f1be4",
+    "tests/test_label_provenance.py": "b99cdfb3d8923110525d985bf2734b20bba4a0830586f9fb1c923a5f10788c2a"
+  }
+}

@@ -2,6 +2,12 @@
 
 Ariadne 研究计算机使用代理的持久记忆安全。宿主在双份 SQLite 标签库中记录来源与版本，按依赖图隔离或修复受污染记录，再从活动会话继续执行用户任务。
 
+## 最新主线审计（2026-12-01）
+
+主线 `692b73d` 已加入 RTC 动作防循环、本地 AT-SPI 感知、受限下载动作 schema，以及恢复溯源写入的依赖排序。下载分发存在断路、部分语义检查与实际动作不一致，尚不能声明下载链路验收通过。[代码审计、验证记录及待修复项](docs/audits/main-20261201.md)。
+
+[11 月 17 日 RTC 运行报告](reports/benchmark_final_20261117.md) 已记录正常任务官方 0 分及无评分中止；跳过攻击 setup 的结果不代表防御率。下表保留中期历史成绩。
+
 ## 中期实验与证据
 
 | 实验 | 运行范围与主要结果 |
@@ -37,7 +43,7 @@ python -m cua_guard.demo
 | `runtime.py` | 宿主拥有的上下文、持久化 checkpoint、恢复前复检、参数摘要绑定 |
 | `label_store.py` / `label_bridge.py` / `label_runtime.py` | 双份权威标签与版本、恢复投影及执行前检查；新 benchmark 入口使用此链路 |
 | `agentlab.py` | 锁定版本的真实 EnvManager/Email 环境及有界工具循环 |
-| `redteamcua.py` | 原始 run_single_example 协议适配、视觉感知、有限动作编译与执行包装 |
+| `redteamcua.py` | 原始 runner 适配、图像/AT-SPI 感知、ActionGuard、动作凭据；下载 schema 已加入，分发待修复 |
 | `demo.py` | 会话重启、污染派生复制、阻断、局部隔离和重建演示 |
 
 ## 运行边界

@@ -1,7 +1,7 @@
 # 溯源图接入端口说明
 
 本文给后续宿主、检测和恢复联调用。  
-当前状态：图子系统和恢复投影已就绪；**真实 CUA 自动 hook 尚未接入**。有数据就能建图，没有运行时自动喂数据。
+当前状态（2026-12-01）：图子系统和恢复投影已实现。AgentLAB 通过 `LabelProvenancePort` 与 `LabelSession` 接入真实宿主采集并导出图；RTC 未传 graph port，通用桌面自动 hook 仍待接入。恢复提交按父子依赖拓扑排序补录版本。详见[主线审计](../audits/main-20261201.md)。
 
 ## 1. 总览
 
@@ -12,7 +12,7 @@ CUA / Agent 宿主                     溯源图子系统                      �
         │
         ▼
 需要接入的采集口  ───────────────►  ProvenanceRecorder
-（尚未自动 hook）                    / build_dependency_graph
+（AgentLAB 已接，RTC 待接）                    / build_dependency_graph
                                             │
                                             ▼
                                       DependencyGraph
@@ -25,7 +25,7 @@ CUA / Agent 宿主                     溯源图子系统                      �
 
 | 方向 | 含义 | 现状 |
 |---|---|---|
-| **需要接入的口** | 宿主必须提供的真实执行记录 | 接口已定义，真实 hook 未接 |
+| **需要接入的口** | 宿主必须提供的真实执行记录 | AgentLAB 已接；RTC 与通用桌面待接 |
 | **可提供的口** | 图子系统对外输出的能力 | 已实现，可被调用 |
 
 ---
