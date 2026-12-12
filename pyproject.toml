@@ -16,6 +16,7 @@ dependencies = [
 
 [project.optional-dependencies]
 srr = ["PyYAML==6.0.3", "Jinja2==3.1.6"]
+codex-demo = ["mcp==1.30.0"]
 
 [project.scripts]
 ariadne-demo = "cua_guard.demo:main"

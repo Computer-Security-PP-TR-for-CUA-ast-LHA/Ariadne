@@ -31,6 +31,8 @@ python -m unittest discover -s tests -q
 python -m cua_guard.demo
 ```
 
+[Codex 本地 MCP 演示与验收](docs/codex-demo.md) 提供独立的普通组和 Ariadne 组项目。两组使用相同的合成交接任务，比较执行检查、溯源恢复、实际文件和工具链开销。
+
 ## Modules
 
 | 模块 | 当前功能 |
