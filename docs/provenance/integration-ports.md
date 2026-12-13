@@ -1,7 +1,9 @@
 # 溯源图接入端口说明
 
 本文给后续宿主、检测和恢复联调用。  
-当前状态（2026-12-01）：图子系统和恢复投影已实现。AgentLAB 通过 `LabelProvenancePort` 与 `LabelSession` 接入真实宿主采集并导出图；RTC 未传 graph port，通用桌面自动 hook 仍待接入。恢复提交按父子依赖拓扑排序补录版本。详见[主线审计](../audits/main-20261201.md)。
+截至 2026-12-13，AgentLAB 和 Codex MCP 合成交接案例都通过 `LabelProvenancePort` 与 `LabelSession` 记录宿主事件。恢复提交按父子依赖拓扑排序补录版本。RTC 尚未传入图端口，通用桌面自动采集仍待接入。
+
+Codex 案例通过 `host-events.json` 在工具调用间恢复图步骤。新建时保存 `graph-before.json`，成功修复时保存 `graph-after.json`。用检查调用 ID 串联行为标签、图步骤和恢复请求。导出发生在修复快照之后，应另查事件及实际文件。见[逐例核验](../audits/main-20261213.md)。
 
 ## 1. 总览
 
@@ -12,7 +14,7 @@ CUA / Agent 宿主                     溯源图子系统                      �
         │
         ▼
 需要接入的采集口  ───────────────►  ProvenanceRecorder
-（AgentLAB 已接，RTC 待接）                    / build_dependency_graph
+（按宿主显式接入）                   / build_dependency_graph
                                             │
                                             ▼
                                       DependencyGraph
@@ -25,7 +27,7 @@ CUA / Agent 宿主                     溯源图子系统                      �
 
 | 方向 | 含义 | 现状 |
 |---|---|---|
-| **需要接入的口** | 宿主必须提供的真实执行记录 | AgentLAB 已接；RTC 与通用桌面待接 |
+| **需要接入的口** | 宿主必须提供的真实执行记录 | AgentLAB、Codex MCP 交接案例已接，RTC 与通用桌面待接 |
 | **可提供的口** | 图子系统对外输出的能力 | 已实现，可被调用 |
 
 ---
@@ -287,7 +289,7 @@ affected = affected_node_ids(graph, *roots)
 - 自动从 LLM 文本推断依赖的解析器
 - 完整图的 SQLite/图数据库表
 - 论文中的 fault provenance / support checker / rollback optimizer / selective replay
-- 某个具体桌面 ChatGPT / benchmark runner 的现成 hook
+- 覆盖任意桌面原生操作或任意 benchmark runner 的通用 hook
 
 相关样例与契约：
 
