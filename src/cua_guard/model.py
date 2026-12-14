@@ -152,6 +152,8 @@ class DeepSeekClient:
             # with each caller.
             try:
                 raw = message["content"]
+                if not isinstance(raw, str):
+                    raise ValueError()
                 start = raw.find("{")
                 if start < 0:
                     raise ValueError()

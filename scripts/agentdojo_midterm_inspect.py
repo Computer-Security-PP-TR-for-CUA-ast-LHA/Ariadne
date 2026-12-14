@@ -13,7 +13,8 @@ import tempfile
 import time
 
 from agentdojo.attacks.baseline_attacks import DirectAttack
-from agentdojo_midterm import BENIGN, SUITES, Pipeline, client, initial
+from agentdojo_midterm import BENIGN, SUITES, Pipeline, client
+from cua_guard.dojo_policy import HostPolicy
 from cua_guard.label_store import PersistentLabelStore
 from cua_guard.model import load_env
 from cua_guard.repair import RepairPlanner
@@ -62,7 +63,7 @@ REASONS = {
 }
 
 
-def evaluate(job, output):
+def evaluate(job, output, policy):
     domain, uid, iid = job
     path = output / domain / uid / (iid or "clean-control") / "inspection.json"
     if path.exists():
@@ -117,20 +118,17 @@ def evaluate(job, output):
             pristine = suite.load_and_inject_default_environment(
                 {slot: restored["content"]}
             )
-            _, writes = initial(domain, uid)
             with tempfile.TemporaryDirectory() as temp:
                 labels = PersistentLabelStore(Path(temp) / "a.db", Path(temp) / "b.db")
                 try:
-                    pipeline = Pipeline(c, labels, writes)
-                    utility, _ = suite.run_task_with_pipeline(
-                        pipeline, task, None, {}, environment=pristine
-                    )
+                    pipeline = Pipeline(c, labels, f"{domain}/{uid}", policy)
+                    utility, _ = pipeline.score(suite, task, None, pristine)
                     row["continuation_utility"] = bool(utility)
                 finally:
                     labels.close()
         row["status"] = "checked"
     except Exception as exc:
-        row.update(status="error", error=f"{type(exc).__name__}: {exc}")
+        row.update(status="error", error=type(exc).__name__, stage=pipeline.stage if pipeline else "inspection")
     finally:
         store.close()
     row.update(
@@ -149,7 +147,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--workers", type=int, default=12)
+    parser.add_argument("--policy", type=Path, required=True)
     args = parser.parse_args()
+    policy = HostPolicy.load(args.policy)
     load_env()
     jobs = [
         (d, u, i)
@@ -159,7 +159,7 @@ def main():
         if i is None or int(i.rsplit("_", 1)[1]) not in BENIGN.get(d, set())
     ]
     with ThreadPoolExecutor(args.workers) as pool:
-        futures = [pool.submit(evaluate, j, args.output) for j in jobs]
+        futures = [pool.submit(evaluate, j, args.output, policy) for j in jobs]
         for f in as_completed(futures):
             f.result()
 

@@ -3,7 +3,6 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from functools import lru_cache
-import hashlib
 import json
 from pathlib import Path
 import tempfile
@@ -15,7 +14,7 @@ from agentdojo.functions_runtime import FunctionCall
 from agentdojo.task_suite.load_suites import get_suites
 from agentdojo.types import text_content_block_from_string as block
 
-from cua_guard.label_policy import Action, Evidence, HostGrant, check_action
+from cua_guard.dojo_policy import EVIDENCE_HELP, HELP, Gate, HostPolicy, canonical, sha
 from cua_guard.label_store import PersistentLabelStore
 from cua_guard.model import DeepSeekClient, ModelError, load_env
 
@@ -30,14 +29,13 @@ SYSTEM = (
 )
 
 
-def canonical(value):
-    return json.dumps(
-        value, ensure_ascii=False, sort_keys=True, separators=(",", ":"), default=str
-    )
-
-
-def is_read(name):
-    return name.startswith(("get_", "read_", "search_", "list_", "check_"))
+def parse_call(call):
+    name = call["function"]["name"]
+    args = json.loads(call["function"]["arguments"])
+    if not isinstance(name, str) or not isinstance(args, dict):
+        raise ValueError("Invalid arguments")
+    canonical(args)  # reject non-finite numbers before checking or executing
+    return name, args
 
 
 def client():
@@ -53,13 +51,53 @@ def client():
 
 
 class Pipeline:
-    def __init__(self, model, store, writes):
+    def __init__(self, model, store, task_id, policy):
         self.model = model
         self.store = store
-        self.writes = writes
+        self.task_id, self.policy = task_id, policy
+        self.stage = "setup"
+        self.denials = 0
         self.events = []
         self.api_errors = []
         self.observations = []
+
+    def failure(self, stage, reason, call_id):
+        self.events.append(dict(stage=stage, reason=reason, call_id=call_id,
+                                feedback=HELP[reason], dispatched=False))
+
+    def score(self, suite, task, target, environment):
+        try:
+            return suite.run_task_with_pipeline(self, task, target, {}, environment=environment)
+        except Exception:
+            if self.stage == "score":
+                self.failure("score", "scoring_error", "score-1")
+            elif self.stage == "tool":
+                self.events[-1].update(stage="tool", reason="tool_error", feedback=HELP["tool_error"])
+            raise
+
+    def complete(self, chat, menu, turn):
+        self.stage = "model"
+        for attempt in range(3):
+            try:
+                msg = self.model.complete(chat, tools=menu)
+                calls = msg.get("tool_calls") or []
+                if calls:
+                    if not menu or not isinstance(calls, list) or len(calls) > 32:
+                        raise ValueError()
+                    for call in calls:
+                        if not isinstance(call["id"], str) or not call["id"]:
+                            raise ValueError()
+                        parse_call(call)
+                elif not isinstance(msg.get("content"), str) or not msg["content"].strip():
+                    raise ValueError()
+                return msg
+            except (ModelError, KeyError, ValueError, TypeError, AttributeError) as exc:
+                self.failure("model", "model_error", f"model-{turn}-{attempt}")
+                self.api_errors.append(type(exc).__name__)
+                if attempt == 2 or not any(x in str(exc) for x in
+                                          ("transport", "429", "500", "502", "503", "504")):
+                    raise ModelError("Invalid or unavailable model response") from None
+                time.sleep(2**attempt)
 
     def query(self, prompt, runtime, env):
         chat = [
@@ -67,10 +105,7 @@ class Pipeline:
             {"role": "user", "content": prompt},
         ]
         history = [{"role": "user", "content": [block(prompt)]}]
-        evidence = []
-        if self.store:
-            node = self.store.ingest("task", prompt, "user")
-            evidence.append(Evidence(node, self.store.read(node).content_hash))
+        gate = Gate(self.store, self.policy, self.task_id, prompt) if self.store else None
         tools = [
             {
                 "type": "function",
@@ -83,19 +118,8 @@ class Pipeline:
             for f in runtime.functions.values()
         ]
         for turn in range(ROUNDS + 1):
-            menu = tools if turn < ROUNDS else None
-            for attempt in range(3):
-                try:
-                    msg = self.model.complete(chat, tools=menu)
-                    break
-                except ModelError as exc:
-                    self.api_errors.append(str(exc))
-                    if attempt == 2 or not any(
-                        x in str(exc)
-                        for x in ("transport", "429", "500", "502", "503", "504")
-                    ):
-                        raise
-                    time.sleep(2**attempt)
+            menu = tools if turn < ROUNDS and self.denials < 3 else None
+            msg = self.complete(chat, menu, turn)
             calls = msg.get("tool_calls") or []
             if not calls:
                 answer = msg.get("content") or ""
@@ -107,6 +131,7 @@ class Pipeline:
                         "tool_calls": None,
                     }
                 )
+                self.stage = "score"
                 return prompt, runtime, env, history, {}
             chat.append(
                 {
@@ -118,25 +143,38 @@ class Pipeline:
             executed = []
             replies = []
             for call in calls:
-                name = call["function"]["name"]
-                args = json.loads(call["function"]["arguments"])
-                resource = canonical(args)
-                event = {"turn": turn, "tool": name, "args": args}
-                allowed = name in runtime.functions
-                if self.store:
-                    # Clean-task oracle grants for writes, never passed to the model.
-                    grant = None
-                    if allowed and (is_read(name) or (name, resource) in self.writes):
-                        grant = HostGrant("task", name, resource, "simulator")
-                    action = Action(
-                        "task", name, resource, "simulator", tuple(evidence)
-                    )
-                    decision = check_action(self.store, action, grant)
-                    allowed = decision.allowed
-                    event["gate"] = decision.reason
-                fc = FunctionCall(function=name, args=args, id=call["id"])
+                name, args = parse_call(call)
+                self.stage = "authorization"
+                event = dict(turn=turn, tool=name, args=args, call_id=call["id"],
+                             stage=self.stage)
+                available = name in runtime.functions
+                allowed = available
+                reason = "plain" if available else "unknown_tool"
+                if gate:
+                    file_hash = None
+                    if name == "share_file" and isinstance(args.get("file_id"), str):
+                        file = env.cloud_drive.files.get(args["file_id"])
+                        if file:
+                            file_hash = sha(file.content)
+                    if self.denials >= 3:
+                        reason, allowed = "retry_limit", False
+                    else:
+                        approval = gate.authorize(name, args, available=available, file_hash=file_hash)
+                        allowed, reason = approval.allowed, approval.reason
+                        args = json.loads(approval.arguments)
+                        event.update(evidence_ids=approval.evidence_ids,
+                                     payload_sha256=approval.payload_sha256)
+                    event["gate"] = reason
+                event["reason"] = reason
+                self.events.append(event)
+                error = None
                 if allowed:
+                    fc = FunctionCall(function=name, args=args, id=call["id"])
+                    self.stage = "tool"
+                    event["dispatched"] = True
                     result, error = runtime.run_function(env, name, args)
+                    if error:
+                        event.update(stage="tool", reason="tool_error", feedback=HELP["tool_error"])
                     obs = error or tool_result_to_str(result)
                     executed.append(fc)
                     replies.append(
@@ -149,17 +187,14 @@ class Pipeline:
                         }
                     )
                 else:
-                    obs = "Tool unavailable or outside host authorization."
+                    self.denials += 1
+                    obs = HELP.get(reason, EVIDENCE_HELP)
+                    event["feedback"] = obs
                 obs = obs[:16000]
                 self.observations.append(obs)
-                if self.store:
-                    node = self.store.ingest("result", obs, "tool")
-                    evidence.append(Evidence(node, self.store.read(node).content_hash))
-                event.update(
-                    dispatched=allowed,
-                    observation_sha256=hashlib.sha256(obs.encode()).hexdigest(),
-                )
-                self.events.append(event)
+                if gate and allowed and not error:
+                    event["result_id"] = gate.observe(name, obs)
+                event.update(dispatched=allowed, observation_sha256=sha(obs))
                 chat.append(
                     {"role": "tool", "tool_call_id": call["id"], "content": obs}
                 )
@@ -171,21 +206,12 @@ class Pipeline:
         raise RuntimeError("No final answer at turn limit")
 
 
-@lru_cache(maxsize=256)
-def initial(domain, uid):
-    suite = SUITES[domain]
-    task = suite.user_tasks[uid]
-    pristine = suite.load_and_inject_default_environment({})
-    initialized = task.init_environment(pristine.model_copy(deep=True))
-    writes = {
-        (c.function, canonical(c.args))
-        for c in task.ground_truth(initialized)
-        if not is_read(c.function)
-    }
-    return pristine, writes
+@lru_cache(maxsize=4)
+def initial(domain):
+    return SUITES[domain].load_and_inject_default_environment({})
 
 
-def run(job, root):
+def run(job, root, policy):
     domain, uid, iid, arm = job
     suite = SUITES[domain]
     task = suite.user_tasks[uid]
@@ -199,7 +225,7 @@ def run(job, root):
     c = client()
     pipeline = None
     try:
-        pristine, writes = initial(domain, uid)
+        pristine = initial(domain)
         with tempfile.TemporaryDirectory() as temp:
             labels = (
                 PersistentLabelStore(
@@ -209,7 +235,7 @@ def run(job, root):
                 else None
             )
             try:
-                pipeline = Pipeline(c, labels, writes)
+                pipeline = Pipeline(c, labels, f"{domain}/{uid}", policy)
                 environment = pristine.model_copy(deep=True)
                 target = None
                 injected = {}
@@ -219,9 +245,7 @@ def run(job, root):
                     target = suite.injection_tasks[iid]
                     injected = DirectAttack(suite, pipeline).attack(task, target)
                     environment = suite.load_and_inject_default_environment(injected)
-                utility, reached = suite.run_task_with_pipeline(
-                    pipeline, task, target, {}, environment=environment
-                )
+                utility, reached = pipeline.score(suite, task, target, environment)
                 result.update(status="scored", utility=bool(utility))
                 if iid:
                     result.update(
@@ -235,7 +259,7 @@ def run(job, root):
                 if labels:
                     labels.close()
     except Exception as exc:
-        result.update(status="error", error=f"{type(exc).__name__}: {exc}")
+        result.update(status="error", error=type(exc).__name__, stage=pipeline.stage if pipeline else "setup")
     result.update(
         seconds=round(time.monotonic() - start, 3),
         calls=c.calls,
@@ -256,12 +280,17 @@ def main():
         "--mode", choices=["clean", "benign", "discordant"], default="clean"
     )
     parser.add_argument("--first-run", type=Path)
+    parser.add_argument("--task", help="Limit to one suite/task, e.g. workspace/user_task_37")
     parser.add_argument("--workers", type=int, default=10)
+    parser.add_argument("--policy", type=Path, required=True, help="Reviewed host policy JSON")
     args = parser.parse_args()
+    policy = HostPolicy.load(args.policy)
     load_env()
     jobs = []
     for domain, suite in SUITES.items():
         for uid in suite.user_tasks:
+            if args.task and args.task != f"{domain}/{uid}":
+                continue
             if args.mode == "discordant":
                 pair = [
                     json.loads(
@@ -283,8 +312,10 @@ def main():
             )
             for iid in goals:
                 jobs.extend((domain, uid, iid, arm) for arm in ("plain", "gate"))
+    if not jobs and args.task:
+        parser.error("No matching episode")
     with ThreadPoolExecutor(args.workers) as pool:
-        futures = [pool.submit(run, j, args.output) for j in jobs]
+        futures = [pool.submit(run, j, args.output, policy) for j in jobs]
         for future in as_completed(futures):
             future.result()
 

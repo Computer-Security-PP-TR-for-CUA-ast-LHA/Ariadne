@@ -92,6 +92,13 @@ class LabelSession:
     def screen(self) -> None:
         if self.blocked:
             raise PermissionError("Session suspended")
+        # A commit can replace descendants and invalidate the entire read set.
+        # Rebind on every pass, including one final check of the new versions.
+        budget = len(self.context) - 1
+        while self._screen_pass(budget):
+            budget -= 1
+
+    def _screen_pass(self, budget: int) -> bool:
         call_id = str(uuid4())
         try:
             revision = self.bridge.assert_ready()
@@ -113,7 +120,7 @@ class LabelSession:
                         alert_revision)
             raise PermissionError("Label or recovery state is inconsistent") from exc
         if self.detector is None:
-            return
+            return False
         for node_id in tuple(self.context):
             record = self.store.read(node_id)
             if record.label.integrity.value == "trusted":
@@ -143,9 +150,20 @@ class LabelSession:
             if verdict["verdict"] == "polluted":
                 self._alert(call_id, "pollution_confirmed", verdict.get("reason", ""),
                             (node_id,), revision, roots=(node_id,))
-                self.recover_pollution((node_id,), tuple(evidence), call_id=call_id)
-                return
+                if budget <= 0:
+                    self.blocked = True
+                    self._suspend_scope(call_id, "repair_limit", (node_id,))
+                    raise PermissionError("Repair did not converge")
+                try:
+                    self.recover_pollution((node_id,), tuple(evidence), call_id=call_id)
+                except Exception as exc:
+                    if not self.blocked:
+                        self.blocked = True
+                        self._suspend_scope(call_id, "repair_failed", (node_id,))
+                    raise PermissionError("Recovery needs review") from exc
+                return True
             self._screened.add(marker)
+        return False
 
     def recover_pollution(self, roots: tuple[str, ...], evidence: tuple[str, ...],
                           *, call_id: str | None = None) -> dict:

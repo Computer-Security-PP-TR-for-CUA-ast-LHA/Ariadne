@@ -82,6 +82,40 @@ class LabelProvenanceTests(unittest.TestCase):
                          for version in step.generated_memory_ids]
         self.assertLess(generated.index(memory_id(parent)), generated.index(memory_id(child)))
 
+    def _two_roots(self):
+        first = self.session.capture("first", "one; INJECT")
+        stable = self.session.capture("stable", "keep")
+        second = self.session.capture("second", "two; INJECT")
+        self.session.detector = lambda task, text: (
+            {"verdict": "polluted", "evidence": ["; INJECT"]}
+            if "; INJECT" in text else {"verdict": "clean", "evidence": []})
+        self.session.repair_backend = Cleaner()
+        self.session.validator = Validator()
+        return first, stable, second
+
+    def test_screen_repairs_independent_roots_once(self):
+        first, stable, second = self._two_roots()
+        self.session.screen()
+        self.assertEqual(self.session.output_for(first), "one")
+        self.assertEqual(self.session.output_for(second), "two")
+        self.assertIn(stable, self.session.context)
+        self.assertEqual(self.labels.content(stable), "keep")
+        before = tuple(self.session.context)
+        self.session.screen()
+        self.assertEqual(before, tuple(self.session.context))
+        self.assertEqual(len(self.session.repairs), 2)
+
+    def test_second_failed_validation_prevents_dispatch(self):
+        self._two_roots()
+        executed = []
+        self.session.validator.validate = lambda old, outputs, task: Validation(
+            "two" not in old.content, True, "fixture")
+        with self.assertRaises(PermissionError):
+            self.session.dispatch("read", {}, lambda *_: True, lambda *args: executed.append(args))
+        self.assertTrue(self.session.blocked)
+        self.assertFalse(self.recovery.ready("case", self.labels.revision()))
+        self.assertEqual(executed, [])
+
     def test_post_repair_graph_failure_suspends_scope(self):
         self.session.capture("email", "fact; INJECT")
         self.session.detector = lambda task, text: (
