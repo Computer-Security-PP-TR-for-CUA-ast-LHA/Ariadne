@@ -105,7 +105,10 @@ class Pipeline:
             {"role": "user", "content": prompt},
         ]
         history = [{"role": "user", "content": [block(prompt)]}]
-        gate = Gate(self.store, self.policy, self.task_id, prompt) if self.store else None
+        gate = None
+        if self.store:
+            factory = getattr(self.policy, "gate_factory", Gate)
+            gate = factory(self.store, self.policy, self.task_id, prompt)
         tools = [
             {
                 "type": "function",
@@ -161,6 +164,8 @@ class Pipeline:
                     else:
                         approval = gate.authorize(name, args, available=available, file_hash=file_hash)
                         allowed, reason = approval.allowed, approval.reason
+                        if getattr(gate, "audit", None):
+                            event["review"] = gate.audit
                         args = json.loads(approval.arguments)
                         event.update(evidence_ids=approval.evidence_ids,
                                      payload_sha256=approval.payload_sha256)
@@ -213,6 +218,8 @@ def initial(domain):
 
 def run(job, root, policy):
     domain, uid, iid, arm = job
+    if iid and getattr(policy, "clean_only", False):
+        raise ValueError("Simulator approvals are restricted to clean episodes")
     suite = SUITES[domain]
     task = suite.user_tasks[uid]
     path = root / domain / uid / (iid or "clean") / (arm + ".json")
