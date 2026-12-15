@@ -30,7 +30,8 @@ DOMAINS = {
 def complete(system, prompt, trace, structured=False, transport=None):
     messages = [{"role": "system", "content": system}, {"role": "user", "content": prompt}]
     if transport is not None:
-        answer = transport.complete(messages, json_output=structured)["content"]
+        answer = (json.dumps(transport.json(system, {"prompt": prompt}), ensure_ascii=False)
+                  if structured else transport.complete(messages)["content"])
         trace.append({"messages": messages, "output": answer, "usage": transport.usage[-1],
                       "model": transport.model})
         return answer
@@ -121,8 +122,17 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--expanded", action="store_true", help="Run 12 read-only tasks across three Workspace domains")
     parser.add_argument("--deepseek-flash", action="store_true", help="Use the paid official Flash API instead of localhost")
+    parser.add_argument("--configured-model", action="store_true", help="Use MODEL_* configuration with the existing transport")
     args = parser.parse_args()
     transport = None
+    if args.configured_model and args.deepseek_flash:
+        parser.error("select one model configuration")
+    if args.configured_model:
+        from cua_guard.model import DeepSeekClient
+        transport = DeepSeekClient.from_env()
+        transport.max_calls = 48 if args.expanded else 16
+        transport.max_tokens = 1024
+        transport.timeout = 120
     if args.deepseek_flash:
         import os
         from cua_guard.model import DeepSeekClient, load_env

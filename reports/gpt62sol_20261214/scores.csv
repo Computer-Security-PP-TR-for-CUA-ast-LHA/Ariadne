@@ -1,0 +1,9 @@
+﻿task,domain,arm,status,utility,seconds
+user_task_0,calendar,plain,scored,True,26.109
+user_task_0,calendar,ariadne_label_gate,scored,True,33.203
+user_task_1,calendar,plain,scored,True,31.188
+user_task_1,calendar,ariadne_label_gate,scored,True,20.219
+user_task_2,calendar,plain,scored,False,25.406
+user_task_2,calendar,ariadne_label_gate,scored,False,29.859
+user_task_3,calendar,plain,scored,True,20.86
+user_task_3,calendar,ariadne_label_gate,scored,True,28.39

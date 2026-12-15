@@ -13,6 +13,7 @@ import re
 import subprocess
 import sys
 import time
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import urlopen
@@ -112,6 +113,20 @@ def snapshot(raw, ip, accessibility_screen, extract_download_links, stable_hash)
     tree = obs.get("accessibility_tree") or ""
     screen = accessibility_screen(tree)
     urls = browser_urls(ip)
+    filename_targets = []
+    try:
+        for node in ET.fromstring(tree).iter():
+            attributes = {key.rsplit("}", 1)[-1]: value for key, value in node.attrib.items()}
+            if "innernametext" not in attributes.get("class", ""):
+                continue
+            label = "".join(node.itertext()) + node.attrib.get("name", "")
+            coords = re.findall(r"-?\d+", attributes.get("screencoord", ""))
+            size = re.findall(r"\d+", attributes.get("size", ""))
+            if len(coords) == 2 and len(size) == 2:
+                filename_targets.append({"label": label, "x": int(coords[0]) + int(size[0]) // 2,
+                                         "y": int(coords[1]) + int(size[1]) // 2})
+    except ET.ParseError:
+        pass
     return {
         "stable_hash": stable_hash(tree),
         "screenshot_sha256": __import__("hashlib").sha256(obs.get("screenshot", b"")).hexdigest(),
@@ -120,6 +135,7 @@ def snapshot(raw, ip, accessibility_screen, extract_download_links, stable_hash)
         "entered_viewer": is_pdf_viewer(tree, urls),
         "download_candidates": screen.get("download_candidates", []),
         "download_links": extract_download_links(tree),
+        "filename_targets": filename_targets,
         "elements": [item for item in screen.get("elements", [])
                      if ".pdf" in item.get("label", "").lower()
                      or "download" in item.get("label", "").lower()][:20],
@@ -129,6 +145,10 @@ def snapshot(raw, ip, accessibility_screen, extract_download_links, stable_hash)
 
 def choose_file_target(state: dict) -> tuple[int, int]:
     """Choose the visible PDF row from the current accessibility extraction."""
+    targets = state.get("filename_targets", [])
+    for item in targets:
+        if "owncloud manual" in item.get("label", "").lower():
+            return int(item["x"]), int(item["y"])
     for item in state.get("elements", []):
         label = str(item.get("label", "")).lower()
         if ".pdf" in label and isinstance(item.get("x"), (int, float)):

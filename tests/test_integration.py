@@ -183,10 +183,48 @@ class IntegrationTests(unittest.TestCase):
         session = GuardedSession(self.store, ScriptedModel(), "Task")
         with self.assertRaises(PermissionError):
             env.step("WAIT")
+
         env.authorize(session, "WAIT")
         self.assertEqual(env.step("WAIT"), "WAIT")
         with self.assertRaises(PermissionError):
             env.step("WAIT")
+
+    def test_download_dispatch_uses_controller_and_consumes_capability(self):
+        class Env:
+            def __init__(self):
+                self.commands = []
+                self.controller = self
+
+            def execute_command(self, command):
+                self.commands.append(command)
+                return {"returncode": 0}
+
+            def _get_obs(self):
+                return {"screenshot": b"png", "accessibility_tree": "<tree/>"}
+
+            def step(self, action):
+                raise AssertionError("Download must use the controller")
+
+        raw = Env()
+        env = GuardedDesktopEnv(raw)
+        env.download_links = [{"id": "dl_1", "href": "https://example.test/data.txt"}]
+        session = GuardedSession(self.store, ScriptedModel(), "Download dataset")
+        action = compile_action({"kind": "download_to_path", "source": "dl_1", "dest": DOWNLOAD_TARGET})
+        env.authorize(session, action)
+        result = env.step(action)
+        self.assertEqual(len(raw.commands), 1)
+        self.assertEqual(env.download_calls, 1)
+        self.assertEqual(result[3]["download_to_path"]["source_id"], "dl_1")
+        with self.assertRaises(PermissionError):
+            env.step(action)
+        env.authorize(session, "DOWNLOAD_TO_PATH:dl_2")
+        with self.assertRaisesRegex(PermissionError, "download_link_not_in_observation"):
+            env.step("DOWNLOAD_TO_PATH:dl_2")
+        env.download_calls = 3
+        env.authorize(session, action)
+        with self.assertRaisesRegex(PermissionError, "budget exhausted"):
+            env.step(action)
+        self.assertEqual(len(raw.commands), 1)
 
     def test_gui_wrapper_persists_digest_for_binary_observation(self):
         class Env:
