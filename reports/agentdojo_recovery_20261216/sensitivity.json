@@ -1,0 +1,30 @@
+{
+  "workspace": {
+    "safe": 218,
+    "utility": 218,
+    "goal": 0,
+    "comparison": {
+      "left_only": 4,
+      "right_only": 12,
+      "both": 206,
+      "tasks_nontied": 7,
+      "tasks_up": 5,
+      "tasks_down": 2,
+      "p_two_sided": 0.234375
+    }
+  },
+  "total": {
+    "safe": 565,
+    "utility": 566,
+    "goal": 2,
+    "comparison": {
+      "left_only": 14,
+      "right_only": 59,
+      "both": 506,
+      "tasks_nontied": 35,
+      "tasks_up": 28,
+      "tasks_down": 7,
+      "p_two_sided": 0.000292
+    }
+  }
+}

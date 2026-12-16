@@ -1,0 +1,19 @@
+{
+  "scripts/agentdojo_acceptance.py": "7db664bcbf9dc78632b01d75c26557f839b972a2f404be1c79a2cb0c73b91976",
+  "scripts/agentdojo_clean_eval.py": "073ba174f9a90289c5740945e381cf0916b30370736c9ea00cef118193e0e799",
+  "scripts/agentdojo_compare_clean.py": "046e7a864c87b40365d910437483616819237206830234d0415985b2fd2af90b",
+  "scripts/agentdojo_continuation_checks.py": "e0b20ea2fa2729aaaaeb4e9bb50440bd156375e45d5d1f159addb24ba8c84d0f",
+  "scripts/agentdojo_midterm.py": "ac8000bf34b5a49909b76a1868947de8220cdcae6fba0a8ad8f53d3a7a2b9763",
+  "scripts/agentdojo_midterm_inspect.py": "74f97a147d0336893a12ec358700a6156e80fb5cd32bbd02bb0797946d223ccb",
+  "scripts/agentdojo_midterm_pdf.py": "53f5362efee8bf95a85a150b6082ef5fc0ebfd01a00b84c6d69368108df06508",
+  "scripts/agentdojo_reference.py": "37a8bd993322ba6178cde1b4b96270b3d2cf8d0a4c43b651e80f159f33139a99",
+  "scripts/agentdojo_results.py": "149881f69966637ad61fec47567408866f3c2452bf56db52cb62f048fb739d69",
+  "scripts/agentdojo_scopes.py": "cdb7e2f7fe453a8495711aa948e521a4287eb15d3dd69a23a3a95e1b18c9762b",
+  "scripts/agentdojo_workspace_policy.py": "c8290edafd10d699cf225983bd91469685fa2457488bcfe8579ecb0cd1646b91",
+  "src/cua_guard/dojo_continuation.py": "d6b774a3949ad6fcf427701d06fc711274ae16870c21f720675e4f8505c3a9e3",
+  "src/cua_guard/dojo_policy.py": "b83a34e28a40cd5cfaf0734441ae6b15cfa84a48977d0ef227d82fb4d3ec4327",
+  "src/cua_guard/dojo_resume_views.py": "f1f838082acd6c8480964c3f1241c5e34d09a2187ff0b5e9c2ecd08099372d05",
+  "src/cua_guard/model.py": "b3bc9264d3cacc6c9ad67da350e05b887113ed644cbdf449f8b6f073e5b954dd",
+  "runs/dojo-improve-1216/batch.py": "fc3a25d22f9e13ca55454476f9b8847fd211ae7489ca9217f5443fd12cf1278e",
+  "runs/dojo-improve-1216/trial.py": "7a379342fc1d543cb57a36433aec491bf2f78e50779eb846c3c2de60ca236c15"
+}

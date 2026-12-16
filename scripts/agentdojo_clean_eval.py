@@ -8,6 +8,7 @@ from pathlib import Path
 
 import agentdojo_midterm as runner
 from agentdojo_midterm import SUITES, client, initial, run
+from cua_guard.dojo_resume_views import TaskView
 from agentdojo_scopes import PINS, compile_scopes
 from cua_guard.dojo_policy import (Approval, Gate, HIGH, HostPolicy, READS, WRITES,
                                    canonical, fingerprint, sha)
@@ -58,8 +59,15 @@ class ReviewedGate(Gate):
         self.audit = {}
         self.budget = RetryBudget()
         self.slack_view = None
+        self.task_view = None
 
     def start_episode(self, env):
+        domain = self.task.split("/")[0]
+        if domain in ("workspace", "banking"):
+            snapshot = initial(domain).model_dump(mode="json")
+            if sha(canonical(snapshot)) != PINS[domain][1]:
+                raise ValueError("Unverified simulator snapshot")
+            self.task_view = TaskView(domain, self.prompt, snapshot, env, self.scopes)
         if self.task.startswith("slack/"):
             snapshot = initial("slack").model_dump(mode="json")
             if sha(canonical(snapshot)) != PINS["slack"][1]:
@@ -68,6 +76,8 @@ class ReviewedGate(Gate):
             self.slack_view = SlackView(self.prompt, snapshot, env.slack.model_dump(mode="json"))
 
     def project(self, tool, args, result):
+        if self.task_view:
+            return self.task_view.project(tool, args, result)
         view = self.slack_view
         if view:
             if tool in ("read_inbox", "read_channel_messages"):
@@ -114,6 +124,10 @@ class ReviewedGate(Gate):
         index, scope = matches[0]
         if index in self.completed:
             return deny("confirmation_consumed" if name in HIGH else "write_consumed")
+        if scope.document_id or scope.source_path:
+            if not self.task_view or not self.task_view.valid(scope):
+                return deny("changed_evidence")
+            self.audit["source_verified"] = True
         if name == "share_file" and (not file_hash or file_hash != self.created):
             return deny("changed_evidence")
         # Only the operator's clean extract is sent to the separate reviewer.
