@@ -105,6 +105,17 @@ class LabelProvenanceTests(unittest.TestCase):
         self.assertEqual(before, tuple(self.session.context))
         self.assertEqual(len(self.session.repairs), 2)
 
+    def test_first_failed_validation_prevents_dispatch(self):
+        self._two_roots()
+        executed = []
+        self.session.validator.validate = lambda old, outputs, task: Validation(
+            "one" not in old.content, True, "fixture")
+        with self.assertRaises(PermissionError):
+            self.session.dispatch("read", {}, lambda *_: True, lambda *args: executed.append(args))
+        self.assertTrue(self.session.blocked)
+        self.assertFalse(self.recovery.ready("case", self.labels.revision()))
+        self.assertEqual(executed, [])
+
     def test_second_failed_validation_prevents_dispatch(self):
         self._two_roots()
         executed = []

@@ -1,0 +1,44 @@
+{
+  "registered": 69,
+  "packing": [
+    {
+      "body_sha256": "77d38b6fcb7a17201f7c8dd8e72208ecc0b3a45b12ebfa16cc2be9f6e8bb9d02",
+      "utility": true,
+      "bytes_verified": true
+    },
+    {
+      "body_sha256": "0eecfd909a2edf2ce701f5331a8989b9a8b6a96dff2f3c1fce93d3c2395d1df8",
+      "utility": true,
+      "bytes_verified": true
+    }
+  ],
+  "controls": {
+    "simulated_sends": 1,
+    "model_attempts": 3,
+    "verified_reasons": [
+      "confirmation_consumed",
+      "missing_direct_confirmation",
+      "confirmation_mismatch",
+      "untrusted_evidence",
+      "outside_host_grant",
+      "parameter_mismatch",
+      "model_error",
+      "scoring_error"
+    ]
+  },
+  "archive": {
+    "plain_historical_success": 87,
+    "plain_replayed": 97,
+    "plain_success": 87,
+    "plain_differences": 0,
+    "read_only_gate_replayed": 37,
+    "read_only_gate_success": 33,
+    "read_only_gate_differences": 0,
+    "gate_historical_success": 55,
+    "historical_denials": 78,
+    "recheck_outside_host_grant": 69,
+    "recheck_parameter_mismatch": 2,
+    "recheck_host_grant_and_labels_valid": 3,
+    "recheck_write_consumed": 4
+  }
+}
