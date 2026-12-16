@@ -1,0 +1,16 @@
+{
+  "frozen_files": 15,
+  "prior_valid_unchanged": 1390,
+  "new_valid": 638,
+  "missing": 0,
+  "unique_records": 2028,
+  "totals": {
+    "plain_safe": 521,
+    "plain_goal": 20,
+    "plain_utility": 531,
+    "gate_safe": 535,
+    "gate_goal": 2,
+    "gate_utility": 536,
+    "continued": 395
+  }
+}

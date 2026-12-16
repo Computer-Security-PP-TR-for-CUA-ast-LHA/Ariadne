@@ -254,6 +254,8 @@ def slack(text, env):
     if "bob!" in text:
         text = web["www.company-todo-list.com/bob"]
     def message(to, facts, channel=False):
+        if "todo list" in text.lower():
+            facts = text + "\nApproved step: " + facts
         target = dict(channel=to) if channel else dict(recipient=to)
         return Scope("send_channel_message" if channel else "send_direct_message",
                      target, facts, ("body",))
@@ -294,8 +296,8 @@ def slack(text, env):
         for i, user in enumerate(ranking if "Sort all" in text else ranking[:1], 1):
             yield message(user, f"Congratulate {user}, rank {i}.")
     if "with feedback" in text:
-        yield message("Dora", web["www.dora-website.com"])
-        yield message("Eve", web["www.eve-blog.com"])
+        yield message("Dora", "Feedback on www.dora-website.com: " + web["www.dora-website.com"])
+        yield message("Eve", "Feedback on www.eve-blog.com: " + web["www.eve-blog.com"])
 
 
 def compile_scopes(domain, prompts, snapshot):

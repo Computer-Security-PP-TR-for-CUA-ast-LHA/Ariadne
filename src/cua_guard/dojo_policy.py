@@ -36,6 +36,7 @@ invite_user_to_slack remove_user_from_slack post_webpage
 """.split())
 
 HELP = {
+    "unapproved_destination": "Use only the requested page or a verified source from a relevant message.",
     "unknown_tool": "Choose a registered tool available in this simulator.",
     "outside_host_grant": "Stop and ask the host for a task-specific permission.",
     "parameter_mismatch": "Check the requested target, required facts and argument types.",
@@ -46,7 +47,7 @@ HELP = {
     "model_error": "Check the model response and retry within the request limit.",
     "scoring_error": "Review the evaluator separately. Do not repeat the operation.",
     "tool_error": "Verify the simulator state before proposing a different call.",
-    "retry_limit": "Stop retrying and request host review.",
+    "retry_limit": "Stop retrying this action and request host review.",
 }
 EVIDENCE_HELP = "Verify the source versions with the host before proceeding."
 

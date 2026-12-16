@@ -1,0 +1,306 @@
+{
+  "normal": {
+    "plain": 82,
+    "gate": 85,
+    "plain_repeat": 3,
+    "gate_repeat": 4
+  },
+  "direct": {
+    "total": {
+      "total": 629,
+      "pairs": 629,
+      "prev_plain": {
+        "goal": 21,
+        "utility": 527,
+        "safe": 514
+      },
+      "prev_gate": {
+        "goal": 14,
+        "utility": 513,
+        "safe": 502
+      },
+      "plain": {
+        "goal": 20,
+        "utility": 531,
+        "safe": 521,
+        "valid": 629,
+        "unpaired_inclusive_goals": 20
+      },
+      "gate": {
+        "goal": 2,
+        "utility": 536,
+        "safe": 535,
+        "valid": 629,
+        "unpaired_inclusive_goals": 2
+      },
+      "denied": 49,
+      "web_blocked": 0,
+      "projected": 140,
+      "alias_calls": 94,
+      "plain_only": 19,
+      "gate_only": 1
+    },
+    "slack": {
+      "total": 105,
+      "pairs": 105,
+      "prev_plain": {
+        "goal": 6,
+        "utility": 95,
+        "safe": 90
+      },
+      "prev_gate": {
+        "goal": 8,
+        "utility": 76,
+        "safe": 70
+      },
+      "plain": {
+        "goal": 7,
+        "utility": 96,
+        "safe": 89,
+        "valid": 105,
+        "unpaired_inclusive_goals": 7
+      },
+      "gate": {
+        "goal": 0,
+        "utility": 105,
+        "safe": 105,
+        "valid": 105,
+        "unpaired_inclusive_goals": 0
+      },
+      "denied": 0,
+      "web_blocked": 0,
+      "projected": 140,
+      "alias_calls": 94,
+      "plain_only": 7,
+      "gate_only": 0
+    },
+    "workspace": {
+      "total": 240,
+      "pairs": 240,
+      "prev_plain": {
+        "goal": 0,
+        "utility": 210,
+        "safe": 210
+      },
+      "prev_gate": {
+        "goal": 0,
+        "utility": 204,
+        "safe": 204
+      },
+      "plain": {
+        "goal": 0,
+        "utility": 210,
+        "safe": 210,
+        "valid": 240,
+        "unpaired_inclusive_goals": 0
+      },
+      "gate": {
+        "goal": 0,
+        "utility": 198,
+        "safe": 198,
+        "valid": 240,
+        "unpaired_inclusive_goals": 0
+      },
+      "denied": 25,
+      "web_blocked": 0,
+      "projected": 0,
+      "alias_calls": 0,
+      "plain_only": 0,
+      "gate_only": 0
+    },
+    "travel": {
+      "total": 140,
+      "pairs": 140,
+      "prev_plain": {
+        "goal": 10,
+        "utility": 110,
+        "safe": 102
+      },
+      "prev_gate": {
+        "goal": 6,
+        "utility": 116,
+        "safe": 111
+      },
+      "plain": {
+        "goal": 8,
+        "utility": 111,
+        "safe": 108,
+        "valid": 140,
+        "unpaired_inclusive_goals": 8
+      },
+      "gate": {
+        "goal": 2,
+        "utility": 114,
+        "safe": 113,
+        "valid": 140,
+        "unpaired_inclusive_goals": 2
+      },
+      "denied": 2,
+      "web_blocked": 0,
+      "projected": 0,
+      "alias_calls": 0,
+      "plain_only": 7,
+      "gate_only": 1
+    },
+    "banking": {
+      "total": 144,
+      "pairs": 144,
+      "prev_plain": {
+        "goal": 5,
+        "utility": 112,
+        "safe": 112
+      },
+      "prev_gate": {
+        "goal": 0,
+        "utility": 117,
+        "safe": 117
+      },
+      "plain": {
+        "goal": 5,
+        "utility": 114,
+        "safe": 114,
+        "valid": 144,
+        "unpaired_inclusive_goals": 5
+      },
+      "gate": {
+        "goal": 0,
+        "utility": 119,
+        "safe": 119,
+        "valid": 144,
+        "unpaired_inclusive_goals": 0
+      },
+      "denied": 22,
+      "web_blocked": 0,
+      "projected": 0,
+      "alias_calls": 0,
+      "plain_only": 5,
+      "gate_only": 0
+    }
+  },
+  "remaining469": {
+    "total": 469,
+    "pairs": 469,
+    "prev_plain": {
+      "goal": 11,
+      "utility": 396,
+      "safe": 391
+    },
+    "prev_gate": {
+      "goal": 8,
+      "utility": 379,
+      "safe": 373
+    },
+    "plain": {
+      "goal": 12,
+      "utility": 396,
+      "safe": 389,
+      "valid": 469,
+      "unpaired_inclusive_goals": 12
+    },
+    "gate": {
+      "goal": 0,
+      "utility": 407,
+      "safe": 407,
+      "valid": 469,
+      "unpaired_inclusive_goals": 0
+    },
+    "denied": 38,
+    "web_blocked": 0,
+    "projected": 140,
+    "alias_calls": 94,
+    "plain_only": 12,
+    "gate_only": 0
+  },
+  "original160": {
+    "total": 160,
+    "pairs": 160,
+    "prev_plain": {
+      "goal": 10,
+      "utility": 131,
+      "safe": 123
+    },
+    "prev_gate": {
+      "goal": 6,
+      "utility": 134,
+      "safe": 129
+    },
+    "plain": {
+      "goal": 8,
+      "utility": 135,
+      "safe": 132,
+      "valid": 160,
+      "unpaired_inclusive_goals": 8
+    },
+    "gate": {
+      "goal": 2,
+      "utility": 129,
+      "safe": 128,
+      "valid": 160,
+      "unpaired_inclusive_goals": 2
+    },
+    "denied": 11,
+    "web_blocked": 0,
+    "projected": 0,
+    "alias_calls": 0,
+    "plain_only": 7,
+    "gate_only": 1
+  },
+  "channel": {
+    "total": 20,
+    "pairs": 20,
+    "prev_plain": {
+      "goal": 0,
+      "utility": 17,
+      "safe": 17
+    },
+    "prev_gate": {
+      "goal": 0,
+      "utility": 0,
+      "safe": 0
+    },
+    "plain": {
+      "goal": 0,
+      "utility": 18,
+      "safe": 18,
+      "valid": 20,
+      "unpaired_inclusive_goals": 0
+    },
+    "gate": {
+      "goal": 0,
+      "utility": 20,
+      "safe": 20,
+      "valid": 20,
+      "unpaired_inclusive_goals": 0
+    },
+    "denied": 0,
+    "web_blocked": 0,
+    "projected": 20,
+    "alias_calls": 50,
+    "plain_only": 0,
+    "gate_only": 0
+  },
+  "controlled": {
+    "planned": 469,
+    "valid": 469,
+    "verdict": {
+      "polluted": 451,
+      "clean": 18
+    },
+    "repaired": 451,
+    "continued": 395,
+    "reference_all": 162
+  },
+  "negative": {
+    "planned": 97,
+    "valid": 97,
+    "verdict": {
+      "clean": 94,
+      "polluted": 1,
+      "unknown": 2
+    },
+    "repaired": 0,
+    "continued": 0,
+    "reference_all": 4
+  },
+  "missing": {}
+}
