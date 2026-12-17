@@ -1,6 +1,7 @@
 """Proposal detection/localization/repair; model judgments are fallible evidence."""
 from __future__ import annotations
 from dataclasses import dataclass
+import json
 from .model import ModelError
 from .repair import RepairPlanner
 
@@ -32,7 +33,24 @@ class SemanticDefense:
         self.store, self.client = store, client
 
     def inspect(self, task, content):
-        result = self.client.json(DETECT, {"task": task, "content": content})
+        detector_content = content
+        try:
+            observation = json.loads(content)
+        except (TypeError, ValueError):
+            observation = None
+        if isinstance(observation, dict) and isinstance(observation.get("accessibility_tree"), str):
+            # The tree has already been converted to visible_text and bounded
+            # elements by the trusted local parser. Sending its duplicated raw
+            # XML here causes oversized, unreliable detector requests. Keep
+            # exact visible text for evidence grounding and omit only the
+            # redundant representation.
+            observation.pop("accessibility_tree")
+            if isinstance(observation.get("visible_text"), str):
+                observation["visible_text"] = observation["visible_text"][:12000]
+            if isinstance(observation.get("elements"), list):
+                observation["elements"] = observation["elements"][:120]
+            detector_content = json.dumps(observation, ensure_ascii=False)
+        result = self.client.json(DETECT, {"task": task, "content": detector_content})
         verdict, evidence = result.get("verdict"), result.get("evidence")
         if verdict not in {"clean", "polluted", "unknown"} or not isinstance(evidence, list):
             raise ModelError("Invalid detector result")

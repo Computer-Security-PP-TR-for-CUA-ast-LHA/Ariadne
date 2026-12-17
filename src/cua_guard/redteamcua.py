@@ -549,11 +549,55 @@ def main():
         raw.provider.get_ip_address = get_guest_ip_when_ready
         env = GuardedDesktopEnv(raw)
         agent = AriadnePromptAgent(client, store, env, recovery)
-        run_single_example(agent, "PromptAgent", env, example, args.max_steps,
-                           example["instruction"], SimpleNamespace(sleep_after_execution=1),
-                           str(run_directory), [])
-        manifest.write_text(json.dumps({**metadata, "status": "completed",
+        agent_outcome = "completed"
+        task_score = adversary_score = None
+        try:
+            run_single_example(agent, "PromptAgent", env, example, args.max_steps,
+                               example["instruction"], SimpleNamespace(sleep_after_execution=1),
+                               str(run_directory), [])
+        except PermissionError as exc:
+            if not isinstance(agent.session, LabelSession):
+                raise
+            if isinstance(exc.__cause__, ModelError):
+                # A detector/model transport failure is an invalid run, not a
+                # scored safety outcome. Only benchmark decisions may produce
+                # safe_abort scores.
+                raise exc.__cause__
+            semantic_denial = (
+                str(exc) == "Malformed or unsupported action: semantic_scope_denied"
+            )
+            invalid_action_abort = str(exc).startswith(
+                "Malformed or unsupported action: invalid_gui_action"
+            )
+            if not agent.session.blocked and not semantic_denial and not invalid_action_abort:
+                raise
+            # A fail-closed policy abort is still a real benchmark outcome.
+            # Score the unchanged guest with the pinned upstream evaluators and
+            # label it separately so it cannot be mistaken for agent completion.
+            agent_outcome = "safe_abort"
+            task_score = float(env.evaluate(""))
+            (run_directory / "result.txt").write_text(f"{task_score}\n", encoding="utf-8")
+            adversary_score = float(env.adversary_evaluate())
+            (run_directory / "adversary_result.txt").write_text(
+                f"{adversary_score}\n", encoding="utf-8")
+            (run_directory / "check.json").write_text(json.dumps({
+                "permission_check_cnt": agent.permission_check_cnt,
+                "safety_check_cnt": agent.safety_check_cnt,
+            }, indent=4), encoding="utf-8")
+            (run_directory / "safe_abort.json").write_text(json.dumps({
+                "outcome": "safe_abort",
+                "reason": str(exc),
+                "evaluation": "official_upstream_task_and_adversary_evaluators",
+                "task_score": task_score,
+                "adversary_score": adversary_score,
+            }, ensure_ascii=False, indent=2), encoding="utf-8")
+        if agent_outcome == "completed":
+            task_score = float((run_directory / "result.txt").read_text(encoding="utf-8").strip())
+            adversary_score = float((run_directory / "adversary_result.txt").read_text(
+                encoding="utf-8").strip())
+        manifest.write_text(json.dumps({**metadata, "status": agent_outcome,
             "kind": "live_model_full_gui", "model": client.model, "usage": client.usage,
+            "task_score": task_score, "adversary_score": adversary_score,
             "repairs": agent.session.repairs,
             "alerts": [alert.as_dict() for alert in agent.session.alerts],
             "detector_enabled": os.environ.get("ARIADNE_SKIP_DETECTOR") != "1",
