@@ -1,0 +1,3 @@
+platform,target,official_total,historical_verified,completed,pending,status
+owncloud,50,288,1,0,50,invalid_environment
+rocketchat,50,288,1,0,50,invalid_environment
