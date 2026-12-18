@@ -40,6 +40,12 @@ class LabelProvenancePort:
         self._last_action: str | None = None
         self.snapshot_calls = 0
 
+    def restore(self, steps: list[dict]) -> None:
+        self.steps = [HostStep(**value) for value in steps]
+        self._written = {node[2:] for step in self.steps for node in step.generated_memory_ids}
+        # A subsequent observation must select its own action, not the last concurrent one.
+        self._last_action = None
+
     def _step(self, step_type: str, *, used=(), produced=(), **metadata) -> str:
         step_id = f"s_{len(self.steps) + 1:06d}"
         self.steps.append(HostStep(step_id, step_type, tuple(used),
@@ -48,6 +54,11 @@ class LabelProvenancePort:
 
     def on_session_start(self, version_id: str) -> None:
         self.on_capture(version_id, "task", ())
+
+    def on_turn(self, turn_id: str, task_fingerprint: str) -> None:
+        self._last_action = None
+        self._step("memory_read", purpose="host_turn", turn_id=turn_id,
+                   task_fingerprint=task_fingerprint)
 
     def on_capture(self, version_id: str, artifact: str,
                    parents: tuple[str, ...]) -> None:
@@ -70,18 +81,25 @@ class LabelProvenancePort:
                    ledger_revision=self.bridge.labels.revision())
 
     def on_action(self, call_id: str, tool: str, version_ids: tuple[str, ...],
-                  *, allowed: bool, payload_hash: str) -> None:
+                  *, allowed: bool, payload_hash: str, **metadata) -> None:
         self._last_action = self._step(
             "tool_action", used=tuple(memory_id(v) for v in version_ids),
             call_id=call_id, tool=tool, allowed=allowed,
             payload_hash=payload_hash,
-            ledger_revision=self.bridge.labels.revision())
+            ledger_revision=self.bridge.labels.revision(), **metadata)
 
-    def on_tool_observation(self, tool: str) -> None:
+    def on_tool_observation(self, tool: str, *, call_id: str | None = None) -> None:
+        if call_id is not None:
+            actions = [step for step in self.steps if step.step_type == "tool_action"
+                       and (step.metadata or {}).get("call_id") == call_id
+                       and step.metadata.get("tool") == tool and step.metadata.get("allowed")]
+            if len(actions) != 1:
+                raise RecoveryError("unmatched_tool_observation")
+            self._last_action = actions[0].step_id
         if self._last_action is None:
             raise RecoveryError("missing_tool_action")
         self._last_action = self._step(
-            "tool_observation", used=(self._last_action,), tool=tool)
+            "tool_observation", used=(self._last_action,), tool=tool, call_id=call_id)
 
     def _sync_recovery_writes(self) -> None:
         # Recovery publishes versions through its own coordinator, not through
@@ -97,6 +115,7 @@ class LabelProvenancePort:
             self.on_capture(record.id, record.artifact, record.parents)
 
     def on_recovery_commit(self) -> None:
+        self._last_action = None
         self._sync_recovery_writes()
         self.snapshot(self.bridge.scope_id)
 
@@ -106,7 +125,10 @@ class LabelProvenancePort:
         if self._written != current_ids:
             raise RecoveryError("missing_host_write")
         recorder = ProvenanceRecorder(self.bridge.scope_id)
-        recorder.record_user_input(self.task)
+        turns = [s.metadata["task_fingerprint"] for s in self.steps
+                 if (s.metadata or {}).get("purpose") == "host_turn"]
+        for task in turns or [self.task]:
+            recorder.record_user_input(task)
         steps = tuple(self.steps)
         for index, step in enumerate(steps):
             recorder.record_step(
@@ -115,10 +137,13 @@ class LabelProvenancePort:
                 used_ids=step.used_ids,
                 generated_memory_ids=step.generated_memory_ids,
                 **(step.metadata or {}))
+        supersedes = {edge.target: edge.source for edge in self.bridge.label_snapshot().edges
+                      if edge.kind == "sanitized_from"}
         for record in self.bridge.labels.records():
             recorder.record_memory(
                 memory_id(record.id), status=record.status,
                 derived_from=tuple(memory_id(v) for v in record.parents),
+                supersedes=memory_id(supersedes[record.id]) if record.id in supersedes else None,
                 version_id=record.id,
                 content_sha256=record.content_hash,
                 created_revision=record.created_revision)

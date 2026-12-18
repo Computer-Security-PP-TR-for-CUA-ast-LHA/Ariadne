@@ -1,0 +1,5 @@
+data/
+ariadne.root
+*.pyc
+__pycache__/
+scripts/__pycache__/

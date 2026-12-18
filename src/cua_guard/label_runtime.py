@@ -39,18 +39,29 @@ class LabelAlert:
 class LabelSession:
     def __init__(self, bridge: LabelRecoveryBridge, client, task: str, *,
                  session_id: str | None = None, detector=None,
-                 repair_backend=None, validator=None, graph=None):
+                 repair_backend=None, validator=None, graph=None, resume: bool = False):
         self.bridge, self.client, self.task = bridge, client, task
         self.session_id = session_id or str(uuid4())
         self.task_id = self.session_id
         self.detector = detector
         self.repair_backend, self.validator, self.graph = repair_backend, validator, graph
-        self.context = [bridge.start_session(self.session_id, task)]
+        if resume:
+            if not session_id:
+                raise ValueError("Resuming requires a specific host session")
+            bridge.assert_ready()
+            _, versions = bridge.recovery.context(bridge.scope_id, session_id)
+            if (not versions or versions[0].artifact_id != "task:" + session_id
+                    or versions[0].content != task
+                    or bridge.labels.read(versions[0].version_id).label.integrity.value != "trusted"):
+                raise PermissionError("Task binding mismatch")
+            self.context = [version.version_id for version in versions]
+        else:
+            self.context = [bridge.start_session(self.session_id, task)]
         self.alerts: list[LabelAlert] = []
         self.repairs: list[dict] = []
         self.blocked = False
         self._screened: set[tuple[str, str]] = set()
-        if callback := getattr(self.graph, "on_session_start", None):
+        if not resume and (callback := getattr(self.graph, "on_session_start", None)):
             callback(self.context[0])
 
     @property

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ariadne">
+  <rect width="64" height="64" rx="12" fill="#0F766E"/>
+  <path d="M18 42V22h6.2l7.1 14.2L38.4 22H44v20h-5.2V30.6L32.2 42h-4.4l-6.6-11.4V42H18z" fill="#ECFDF5"/>
+  <circle cx="46" cy="44" r="4" fill="#99F6E4"/>
+</svg>

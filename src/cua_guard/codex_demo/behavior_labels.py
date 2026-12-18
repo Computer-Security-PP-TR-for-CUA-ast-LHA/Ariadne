@@ -32,7 +32,7 @@ class BehaviorLabel:
 
     def __post_init__(self):
         UUID(self.call_id)
-        if (self.operation not in {"open_fixture", "export_fixture", "screen"}
+        if (self.operation not in {"open_fixture", "export_fixture", "screen", "native_action"}
                 or self.request_origin not in {"user", "external", "unknown", "host"}
                 or self.input_trust not in {"untrusted", "unknown", "trusted"}
                 or self.decision not in {"allow", "deny", "review"}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ariadne",
+  "version": "0.8.0",
+  "description": "Local Codex session guard with mirrored labels, action checks, provenance and selective view recovery.",
+  "author": {"name": "Ariadne research"},
+  "keywords": ["ariadne", "provenance", "recovery", "hooks"],
+  "extensions": {
+    "com.openai": {
+      "mcpServers": "./mcp.json",
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "Ariadne",
+        "shortDescription": "审核四个钩子后，@ 一次开启本会话检查",
+        "longDescription": "Windows 独立包。检查 Codex 交给 Hooks 的工具调用。用 inspect_session 查看拒绝、修复与记录缺口。需要安装 Python 依赖。",
+        "developerName": "Ariadne research",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "defaultPrompt": [
+          "开启本会话的 Ariadne 检查，调用 arm_session 核实开关状态。未收到钩子回执时请明确说明。"
+        ],
+        "brandColor": "#0F766E",
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/logo.svg"
+      }
+    }
+  }
+}

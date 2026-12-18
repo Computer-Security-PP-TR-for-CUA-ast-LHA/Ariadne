@@ -2,7 +2,6 @@
 from .contracts import RecoveryError, Version, digest
 from .dgrr import DGRRReachability
 from .graph import VersionGraph
-from .workflow import invoke_recovery
 
 
 class RecoveryCoordinator:
@@ -22,6 +21,9 @@ class RecoveryCoordinator:
             raise ValueError('Graph backend needs a stable configuration identity')
 
     def recover(self, request):
+        # Native hooks also use the ledger on clean reads, without starting LangGraph.
+        from .workflow import invoke_recovery
+
         with self.store.recovery_lock(request.scope_id):
             job = self.store.reserve(request, {'backend': self.backend.identity,
                 'validator': self.validator.identity, 'projection': self.projection.identity,

@@ -2,6 +2,14 @@
 
 Ariadne 研究计算机使用代理的持久记忆安全。宿主在双份 SQLite 标签库中记录来源与版本，按依赖图隔离或修复受污染记录，再从活动会话继续执行用户任务。
 
+## Codex 会话插件 · Windows 0.8.0
+
+[下载独立安装包](releases/Ariadne-Windows-0.8.0.zip?raw=true) · [安装、验证和卸载](docs/portable-install.md)
+
+安装并审核四个 Hooks 后，在本地对话中 `@Ariadne` 一次即可开启本会话检查。插件记录 Codex 交给它的工具调用，拒绝越权操作，并在来源可定位时修复受管资料。独立包不含教学案例、历史记录或开发环境。已验证受控 Shell 拒绝后没有写入；原生 Computer Use 点击的覆盖范围仍需单独实测。
+
+开发者可在仓库根目录运行 `python scripts/build_codex_portable.py runs/Ariadne-Windows-0.8.0.zip` 从源码打包（Python 3.12，目标文件须不存在）。安装项目依赖后运行 `python -m unittest tests.test_native_runtime tests.test_finch_cv` 复测。发布包 SHA-256：`a03ff8d8c5d4f29047d1a9496c3b676d4d25ef5cf44f28798d9b8febe1e1c1c9`。
+
 ## AgentDojo 验收（2026-12-16）
 
 [查看 A01–A05、D01–D04 逐项验收记录](reports/agentdojo_acceptance_20261216/README.md) · [可勾选清单与附页](reports/agentdojo_acceptance_20261216/Ariadne-A01-D04-Acceptance-20261216.pdf)
