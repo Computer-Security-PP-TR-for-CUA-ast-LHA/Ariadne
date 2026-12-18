@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ariadne-cua"
-version = "0.1.0"
+version = "1.0.0"
 description = "Research prototype for persistent provenance and targeted state repair"
 requires-python = ">=3.11"
 dependencies = [

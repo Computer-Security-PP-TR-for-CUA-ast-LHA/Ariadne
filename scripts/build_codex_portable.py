@@ -28,6 +28,8 @@ def encode(value):
 def build(target):
     project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf8"))["project"]
     manifest = json.loads((WINDOWS / "plugin.json").read_text(encoding="utf8"))
+    if manifest["version"] != project["version"]:
+        raise ValueError("Plugin and Python package versions must agree")
     market = json.loads((WINDOWS / "marketplace.json").read_text(encoding="utf8"))
     cmd = r'${PLUGIN_ROOT}\scripts\portable.cmd'
     hook_cmd = f'cmd.exe /d /s /c call "{cmd}" --hook'
@@ -53,7 +55,7 @@ def build(target):
     payload = {"plugin.json": encode(manifest), "hooks/hooks.json": encode(hooks),
                "mcp.json": encode(mcp), "scripts/portable.cmd":
                '@echo off\r\nsetlocal DisableDelayedExpansion\r\n'
-               '"%LOCALAPPDATA%\\Ariadne\\cv08\\Scripts\\python.exe" -I -B -X utf8 "%~dp0portable.py" %1\r\n'
+               '"%LOCALAPPDATA%\\Ariadne\\cv10\\Scripts\\python.exe" -I -B -X utf8 "%~dp0portable.py" %1\r\n'
                'exit /b %ERRORLEVEL%\r\n'}
     for name in ("scripts/hook_guard.py", "scripts/portable.py", "assets/logo.svg",
                  "skills/session-guard/SKILL.md", "skills/web-summary/SKILL.md"):

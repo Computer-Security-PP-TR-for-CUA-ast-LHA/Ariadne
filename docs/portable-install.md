@@ -1,15 +1,15 @@
-# Ariadne 0.8.0 · Windows 版 Codex 会话插件
+# Ariadne 1.0.0 · Windows 版 Codex 会话插件
 
 在本地对话中 `@Ariadne` 一次，插件会检查 Codex 交给它的工具调用，记录允许或拒绝的理由，并筛查工具返回的文本。能定位来源时，插件会隔离受影响的资料片段，保留正常内容供后续任务使用。它不会改写原文件、删除聊天记录或撤销已发生的操作。
 
 ## 安装
 
-下载仓库中的 `releases/Ariadne-Windows-0.8.0.zip`，完整解压到一个固定目录，不需要克隆仓库。准备 Python 3.12 和支持 `codex plugin` 的桌面配套 CLI。首次安装依赖需要联网或本地 wheel。旧版 Ariadne Demo 用户请先停用旧版，避免重复加载。
+从 [GitHub Release v1.0.0](https://github.com/Computer-Security-PP-TR-for-CUA-ast-LHA/Ariadne/releases/tag/v1.0.0) 下载 `Ariadne-Windows-1.0.0.zip`，完整解压到一个固定目录，不需要克隆仓库。准备 Python 3.12 和支持 `codex plugin` 的桌面配套 CLI。首次安装依赖需要联网或本地 wheel。旧版用户请先按照文末步骤移除旧插件和本地市场，再从新目录安装。1.0.0 将依赖安装在独立的 cv10 目录，保留旧环境。请保留原有会话数据，升级后新建会话验证。
 
 在解压后包含 `.agents` 和 `requirements.txt` 的目录打开 PowerShell。若已有同名虚拟环境，先核对用途，不要覆盖其他环境。
 
 ```powershell
-$venv = "$env:LOCALAPPDATA\Ariadne\cv08"
+$venv = "$env:LOCALAPPDATA\Ariadne\cv10"
 py -3.12 -m venv $venv
 & "$venv\Scripts\python.exe" -m pip install -r requirements.txt
 codex plugin marketplace add .

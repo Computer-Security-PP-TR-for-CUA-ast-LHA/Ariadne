@@ -12,7 +12,11 @@
 
 - 12 月 15 日完成 [Slack 与任务续行阶段复测](../reports/agentdojo_resume_20261215/README.md)。12 月 16 日完成 [A01–A05 与 D01–D04 验收](../reports/agentdojo_acceptance_20261216/README.md)。
 - 12 月 16 日的 [R01–R05 阶段记录](../reports/rtc_agentlab_20261216/README.md)保留当时的失败。12 月 17 日补充 [OwnCloud 四组与 Email 跨进程结果](../reports/rtc_agentlab_20261217/README.md)、[受限回放](../reports/rtc864_20261217/README.md)和 [Reddit 浏览器试验](../reports/rtc_browser_20261217/README.md)。
-- 12 月 18 日发布 [Windows 0.8.0](portable-install.md)，新增 [B0–B3 记忆组件实验](../reports/memory_ablation_20261218/README.md)，并[复核历史官方评分](../reports/security_evidence_20261218/README.md)。视频尚在制作。四组 ASR 及原生桌面全覆盖仍无证据。
+- 12 月 18 日发布 [Windows 0.8.0](../releases/Ariadne-Windows-0.8.0.zip)，新增 [B0–B3 记忆组件实验](../reports/memory_ablation_20261218/README.md)，并[复核历史官方评分](../reports/security_evidence_20261218/README.md)。视频尚在制作。四组 ASR 及原生桌面全覆盖仍无证据。
+
+## v1.0.0 发布
+
+[Windows 插件 1.0.0](https://github.com/Computer-Security-PP-TR-for-CUA-ast-LHA/Ariadne/releases/tag/v1.0.0) 与 Python 项目版本一致。安装包包含修复失败和预算耗尽时的暂停处理，运行环境移至独立的 cv10 目录。参见[升级与验证](portable-install.md)。
 
 ## 中期答辩验收清单
 

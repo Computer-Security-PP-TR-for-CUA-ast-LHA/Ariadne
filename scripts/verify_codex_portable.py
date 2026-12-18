@@ -123,7 +123,7 @@ def probes(root, cwd, env, output):
 
 def verify(package, local, codex, output):
     output.mkdir(parents=True, exist_ok=False)
-    runtime = local / "Ariadne/cv08/Scripts/python.exe"
+    runtime = local / "Ariadne/cv10/Scripts/python.exe"
     subprocess.run([runtime, "-I", "-B", "-c",
                     "import importlib.util as u, mcp, langgraph, filelock; "
                     "raise SystemExit(int(u.find_spec('cua_guard') is not None))"], check=True)
@@ -138,6 +138,8 @@ def verify(package, local, codex, output):
                                                       env=env, timeout=45, encoding="utf8"))
         plugin("marketplace", "add", str(package))
         installation = plugin("add", PLUGIN)
+        manifest = json.loads((package / "plugins/ariadne/plugin.json").read_text(encoding="utf8"))
+        expect(installation["version"] == manifest["version"], "Unexpected plugin version")
         root = Path(installation["installedPath"]).resolve()
         expect(root.is_relative_to(cwd.resolve()), "Not an isolated install")
         installed = discover(codex, cwd, env)

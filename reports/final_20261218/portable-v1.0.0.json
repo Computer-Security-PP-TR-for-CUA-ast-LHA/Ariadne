@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "installed": {
+    "hooks": {
+      "preToolUse": "untrusted",
+      "postToolUse": "untrusted",
+      "sessionStart": "untrusted",
+      "userPromptSubmit": "untrusted"
+    },
+    "tools": [
+      "arm_session",
+      "fetch_page",
+      "inspect_session",
+      "protection_status"
+    ]
+  },
+  "checks": {
+    "driver": "synthetic_hook_events",
+    "marker_files": 0,
+    "comparison": {
+      "status": "matched_provided_trace",
+      "calls": 3,
+      "turns": 1,
+      "missing": [],
+      "extra": [],
+      "missing_turns": [],
+      "extra_turns": [],
+      "internal_coverage": "awaiting_host_trace",
+      "duplicate_or_missing_ids": false
+    }
+  },
+  "removed": {
+    "hooks": {},
+    "tools": []
+  }
+}

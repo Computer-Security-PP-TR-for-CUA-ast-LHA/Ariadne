@@ -10,13 +10,13 @@ Ariadne 研究计算机使用代理的持久记忆安全。宿主在双份 SQLit
 - **记忆恢复**　四组受控消融共 3,200 条有效评分。异常条件下，AgentDojo 任务完成 237/291 → 258/291。AgentLAB 自建多来源汇总完成 49/60 → 56/60。这两项比较的是任务完成率，均未取得四组官方 ASR。
 - **桌面验证**　[OwnCloud 单题四条件](reports/rtc_agentlab_20261217/README.md)、[Reddit 浏览器试验](reports/rtc_browser_20261217/README.md)与 [864 个配置的受限回放](reports/rtc864_20261217/README.md)分开统计。完整原生桌面安全收益仍未确定。Codex 演示视频制作中。
 
-## Codex 会话插件 · Windows 0.8.0
+## Codex 会话插件 · Windows 1.0.0
 
-[下载独立安装包](releases/Ariadne-Windows-0.8.0.zip?raw=true) · [安装、验证和卸载](docs/portable-install.md)
+[下载 Windows 安装包](https://github.com/Computer-Security-PP-TR-for-CUA-ast-LHA/Ariadne/releases/download/v1.0.0/Ariadne-Windows-1.0.0.zip) · [版本说明](https://github.com/Computer-Security-PP-TR-for-CUA-ast-LHA/Ariadne/releases/tag/v1.0.0) · [SHA-256](releases/SHA256SUMS-v1.0.0.txt) · [安装、验证和卸载](docs/portable-install.md)
 
 安装并审核四个 Hooks 后，在本地对话中 `@Ariadne` 一次即可开启本会话检查。插件记录 Codex 交给它的工具调用，拒绝越权操作，并在来源可定位时修复受管资料。独立包不含教学案例、历史记录或开发环境。已验证受控 Shell 拒绝后没有写入；原生 Computer Use 点击的覆盖范围仍需单独实测。
 
-开发者可在仓库根目录运行 `python scripts/build_codex_portable.py runs/Ariadne-Windows-0.8.0.zip` 从源码打包（Python 3.12，目标文件须不存在）。安装项目依赖后运行 `python -m unittest tests.test_native_runtime tests.test_finch_cv` 复测。0.8.0 原发布包 SHA-256 为 `a03ff8d8c5d4f29047d1a9496c3b676d4d25ef5cf44f28798d9b8febe1e1c1c9`。当前主线另有恢复失败时的暂停原因处理修订，原发布包保持不变。
+开发者可在仓库根目录运行 `python scripts/build_codex_portable.py runs/Ariadne-Windows-1.0.0.zip` 从源码打包（Python 3.12，目标文件须不存在）。安装项目依赖后运行 `python -m unittest tests.test_native_runtime tests.test_finch_cv` 复测。1.0.0 安装包 SHA-256 为 `06a51eec05460c5207d2d7296233c9043bc3686c97e8cea3f16df33d425bffaa`。
 
 ## AgentDojo 验收（2026-12-16）
 

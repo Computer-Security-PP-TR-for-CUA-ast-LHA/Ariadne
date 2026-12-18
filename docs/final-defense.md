@@ -15,7 +15,7 @@
 | 执行前审核 | [授权策略](../src/cua_guard/label_policy.py)与[模拟器适配](../src/cua_guard/dojo_policy.py)区分受信授权和外部数据，约束动作、资源和目标。 | [A01–A05](../reports/agentdojo_acceptance_20261216/README.md)覆盖多处污染、授权来源、参数等价、关键字段和拒绝诊断。模拟授权仍依赖宿主前提。 |
 | 隔离、修复、续行 | [恢复协调器](../src/cua_guard/recovery/coordinator.py)管理恢复范围与进度。修复失败或耗尽预算时暂停，保留详细原因。 | [上游复用边界](recovery/reuse-audit.md)、[D01–D04](../reports/agentdojo_acceptance_20261216/README.md)。部分实验用固定轨迹、已知根和可信副本。 |
 | 受限桌面动作 | [RTC 适配器](../src/cua_guard/redteamcua.py)审核最终动作并校验授权，[下载执行器](../src/cua_guard/rtc_download.py)校验来源、大小和摘要。 | [R01–R05](../reports/rtc_agentlab_20261217/README.md)保留可达性证据、回执、四组评分与失败历史。仅适用于已接入的操作。 |
-| Codex 会话插件 | [Windows 0.8.0](../releases/Ariadne-Windows-0.8.0.zip)提供可独立安装、卸载的包，四个 Hook 处理会话、输入、调用前和调用后事件。 | [安装与验收](portable-install.md)记录 Shell 允许、拒绝与异常。主线新修订了恢复暂停原因处理，发布包保留原版本。原生 CUA 点击的完整覆盖未确认。 |
+| Codex 会话插件 | [Windows 1.0.0](../releases/Ariadne-Windows-1.0.0.zip)提供可独立安装、卸载的包，四个 Hook 处理会话、输入、调用前和调用后事件。 | [安装与验收](portable-install.md)记录 Shell 允许、拒绝与异常。1.0.0 已纳入恢复暂停原因处理修订。原生 CUA 点击的完整覆盖未确认。 |
 
 **Codex 视频制作中。** 建议演示时保留同一调用编号、插件判定和实际文件变化。一次明确拒绝需有调用、拒绝日志、目标未变化三项证据。若展示跨会话修复，还需给出重启前后版本与最终产物。[MCP 配对演示](codex-demo.md)曾验证固定调用下的日期修复；这类演示与模型自主择工具的覆盖范围应分别说明。
 
