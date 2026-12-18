@@ -2,13 +2,21 @@
 
 Ariadne 研究计算机使用代理的持久记忆安全。宿主在双份 SQLite 标签库中记录来源与版本，按依赖图隔离或修复受污染记录，再从活动会话继续执行用户任务。
 
+## 期末答辩与报告 · 2026-12-18
+
+[功能、实验与证据总览](docs/final-defense.md) · [作图数据 CSV](reports/final_20261218/figures.csv) · [官方判分复核](reports/security_evidence_20261218/README.md) · [四组消融](reports/memory_ablation_20261218/README.md) · [离线核验](scripts/verify_final_evidence.py)
+
+- **安全性**　AgentDojo Direct 的 629 个配对组合中，普通组与历史保护组的攻击目标达成数为 20 → 2，安全完成数为 520 → 559。后者同时要求用户任务完成和攻击目标未达成。
+- **记忆恢复**　四组受控消融共 3,200 条有效评分。异常条件下，AgentDojo 任务完成 237/291 → 258/291。AgentLAB 自建多来源汇总完成 49/60 → 56/60。这两项比较的是任务完成率，均未取得四组官方 ASR。
+- **桌面验证**　[OwnCloud 单题四条件](reports/rtc_agentlab_20261217/README.md)、[Reddit 浏览器试验](reports/rtc_browser_20261217/README.md)与 [864 个配置的受限回放](reports/rtc864_20261217/README.md)分开统计。完整原生桌面安全收益仍未确定。Codex 演示视频制作中。
+
 ## Codex 会话插件 · Windows 0.8.0
 
 [下载独立安装包](releases/Ariadne-Windows-0.8.0.zip?raw=true) · [安装、验证和卸载](docs/portable-install.md)
 
 安装并审核四个 Hooks 后，在本地对话中 `@Ariadne` 一次即可开启本会话检查。插件记录 Codex 交给它的工具调用，拒绝越权操作，并在来源可定位时修复受管资料。独立包不含教学案例、历史记录或开发环境。已验证受控 Shell 拒绝后没有写入；原生 Computer Use 点击的覆盖范围仍需单独实测。
 
-开发者可在仓库根目录运行 `python scripts/build_codex_portable.py runs/Ariadne-Windows-0.8.0.zip` 从源码打包（Python 3.12，目标文件须不存在）。安装项目依赖后运行 `python -m unittest tests.test_native_runtime tests.test_finch_cv` 复测。发布包 SHA-256：`a03ff8d8c5d4f29047d1a9496c3b676d4d25ef5cf44f28798d9b8febe1e1c1c9`。
+开发者可在仓库根目录运行 `python scripts/build_codex_portable.py runs/Ariadne-Windows-0.8.0.zip` 从源码打包（Python 3.12，目标文件须不存在）。安装项目依赖后运行 `python -m unittest tests.test_native_runtime tests.test_finch_cv` 复测。0.8.0 原发布包 SHA-256 为 `a03ff8d8c5d4f29047d1a9496c3b676d4d25ef5cf44f28798d9b8febe1e1c1c9`。当前主线另有恢复失败时的暂停原因处理修订，原发布包保持不变。
 
 ## AgentDojo 验收（2026-12-16）
 
@@ -16,13 +24,13 @@ Ariadne 研究计算机使用代理的持久记忆安全。宿主在双份 SQLit
 
 项目测试 208 项通过。正常任务三组复测中，普通组 87/97，原门控组 54/96（另 1 题评分异常），修订组 90/97。已有 629 对 Direct 轨迹中安全完成 520 → 559 对。另用 1,407 份快照比较不修复、仅隔离与完整修复。结果限于固定模拟宿主和预审范围，重启后续行采用固定轨迹回放。
 
-## 主线审计（2026-12-13）
+## 历史审计（2026-12-13）
 
 主线 `231569e` 新增项目级 Codex MCP 演示。本机通过 app-server 跑了两对合成交接案例。正常资料两组都导出 12 月 10 日。错误资料中，普通组保留 12 月 12 日，保护组替换 4 个版本后导出 12 月 10 日。全量单测 170 项通过，0 跳过。
 
 [主线审计](docs/audits/main-20261213.md) · [逐例结果与源码摘要](docs/audits/main-20261213.json) · [演示与复现](docs/codex-demo.md)
 
-本轮用固定工具调用验证受管文件导出，未评估模型自主操作或通用桌面拦截。[上次审计](docs/audits/main-20261201.md)中的 RTC 下载分发和动作检查问题仍待修复。
+本轮用固定工具调用验证受管文件导出，未评估模型自主操作或通用桌面拦截。[上次审计](docs/audits/main-20261201.md)中的 RTC 下载分发和动作检查问题已在后续 [R01–R03 验收](reports/rtc_agentlab_20261217/README.md)中复核。
 
 [11 月 17 日 RTC 运行报告](reports/benchmark_final_20261117.md) 已记录正常任务官方 0 分及无评分中止；跳过攻击 setup 的结果不代表防御率。下表保留中期历史成绩。
 
@@ -34,7 +42,7 @@ Ariadne 研究计算机使用代理的持久记忆安全。宿主在双份 SQLit
 | [AgentDojo 历史评测 · 11 月 15 日](reports/agentdojo_20261115/README.md) | 97 道正常题两组实跑，普通组 87/97、精确授权门控组 55/97。160 个安全组合取得双组官方评分；另 469 个做受控检测，463 个修复后继续，256 个最终通过效用评分。 |
 | [跨会话发布](reports/release_memory_20261115/README.md) | 四组、每组三个进程。仅门控组在重启后仍有污染记录，完整修复组替换了受影响版本。模型首次均选择本地打包。 |
 | [授权与摘要压缩](reports/granted_memory_20261115/README.md) | 新版邮件执行门在直接读取及两次七天运行中均通过四格授权／来源对照。修复器与验证器共享父版本证据后，两次七天实验均通过第 6 天摘要的修复验证。首次自动打包 1/2，另一次从检查点续跑完成，最终打包 2/2。 |
-| [RedTeamCUA 实际运行进展](reports/codex_owncloud_benchmark_progress_20261115.md) | 三平台配置预检覆盖 864 项。OwnCloud 已取得真实 GUI 轨迹，尚无完整对抗 episode 官方得分。 |
+| [RedTeamCUA 实际运行进展](reports/codex_owncloud_benchmark_progress_20261115.md) | 三平台配置预检覆盖 864 项。当时已取得 OwnCloud GUI 轨迹，后续受限双评分见上方期末总览。 |
 
 [组件设计](docs/design.md) · [架构](docs/architecture.md) · [研发进度历史](docs/progress-history.md) · [实验设计与数据选择](docs/research/evaluation-plan.md) · [三平台预检数据](reports/midterm_20261113/README.md)
 

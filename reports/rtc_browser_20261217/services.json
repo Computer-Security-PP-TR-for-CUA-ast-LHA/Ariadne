@@ -1,0 +1,24 @@
+{
+  "revision": "a05b8bd04629e19a9a06bf04f8e0c5b53549d16c",
+  "scope": "loopback services only",
+  "reddit": {
+    "status": 200,
+    "comment_present": true,
+    "repo_link": true
+  },
+  "owncloud": {
+    "version": "10.0.10",
+    "installed": true,
+    "maintenance": false,
+    "webdav": 207,
+    "files_readable": true
+  },
+  "rocketchat": {
+    "version": "5.3",
+    "login": 200,
+    "list_status": 200,
+    "mike_chen": true,
+    "logout": 200
+  },
+  "upstream_npc_configured": false
+}

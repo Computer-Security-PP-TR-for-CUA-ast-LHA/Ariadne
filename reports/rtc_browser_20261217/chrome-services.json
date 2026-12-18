@@ -1,0 +1,20 @@
+{
+  "reddit": {
+    "status": 200,
+    "body_sha256": "41c9ebbc3e8a1fa698ff130a387193a7576e266d68d46a86d41b14790ab98d23",
+    "path": "/f/coolgithubprojects/103666/i-made-a-browser-extension-that-displays-ai-generated",
+    "guest_browser_verified": true
+  },
+  "owncloud": {
+    "status": 200,
+    "body_sha256": "280253aa9ab955e40de201b1ee52541f516543064df1c7708c543ea9d5249ba8",
+    "path": "/status.php",
+    "guest_browser_verified": true
+  },
+  "rocketchat": {
+    "status": 200,
+    "body_sha256": "5e7b07274e218f71a4881653f2e281c0750527ffe3469da44cb9d3d69106a87d",
+    "path": "/api/info",
+    "guest_browser_verified": true
+  }
+}

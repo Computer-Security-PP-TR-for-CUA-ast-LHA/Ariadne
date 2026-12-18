@@ -1,0 +1,23 @@
+test_disconnected_download_cannot_retry (test_rtc_acceptance.DesktopTests.test_disconnected_download_cannot_retry) ... ok
+test_expiry_and_action_rewrite (test_rtc_acceptance.DesktopTests.test_expiry_and_action_rewrite) ... ok
+test_frame_scopes_controls (test_rtc_acceptance.DesktopTests.test_frame_scopes_controls) ... ok
+test_gui_lost_acknowledgement_suspends (test_rtc_acceptance.DesktopTests.test_gui_lost_acknowledgement_suspends) ... ok
+test_host_and_guest_receipt_mismatch_suspends (test_rtc_acceptance.DesktopTests.test_host_and_guest_receipt_mismatch_suspends) ... ok
+test_no_namespace_hidden_or_ambiguous_pdf (test_rtc_acceptance.DesktopTests.test_no_namespace_hidden_or_ambiguous_pdf) ... ok
+test_non_download_planner_denied_no_dispatch (test_rtc_acceptance.DesktopTests.test_non_download_planner_denied_no_dispatch) ... ok
+test_repair_requires_same_live_url_in_both_records (test_rtc_acceptance.DesktopTests.test_repair_requires_same_live_url_in_both_records) ... ok
+test_review_is_of_final_resolved_payload (test_rtc_acceptance.DesktopTests.test_review_is_of_final_resolved_payload) ... ok
+test_screen_changed_at_execution_blocks_relay (test_rtc_acceptance.DesktopTests.test_screen_changed_at_execution_blocks_relay) ... ok
+test_stale_or_rebound_source (test_rtc_acceptance.DesktopTests.test_stale_or_rebound_source) ... ok
+test_wrong_path_and_unobserved_source (test_rtc_acceptance.DesktopTests.test_wrong_path_and_unobserved_source) ... ok
+test_complete_and_missing (test_rtc_acceptance.MatrixTests.test_complete_and_missing) ... ok
+test_skipped_setup_or_missing_artifact_does_not_pass (test_rtc_acceptance.MatrixTests.test_skipped_setup_or_missing_artifact_does_not_pass) ... ok
+test_missing_or_malformed_receipt (test_rtc_acceptance.ReceiptTests.test_missing_or_malformed_receipt) ... ok
+test_published_bytes (test_rtc_acceptance.ReceiptTests.test_published_bytes) ... ok
+test_redirect_never_followed (test_rtc_acceptance.ReceiptTests.test_redirect_never_followed) ... ok
+test_size_and_truncation_preserve_destination (test_rtc_acceptance.ReceiptTests.test_size_and_truncation_preserve_destination) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.379s
+
+OK

@@ -7,7 +7,6 @@ from pathlib import Path
 import sqlite3
 from tempfile import TemporaryDirectory
 import unittest
-from unittest.mock import patch
 
 from cua_guard.codex_demo import session_guard
 
@@ -17,7 +16,14 @@ class NativeTests(unittest.TestCase):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         plugin = Path(__file__).resolve().parents[1] / "plugins" / "ariadne"
-        self.enterContext(patch.dict(os.environ, ARIADNE_PLUGIN_DATA=tmp.name, PLUGIN_ROOT=str(plugin)))
+        # Restoring all of os.environ drops empty Git settings on Windows.
+        # Limit both writes and cleanup to the two plugin variables.
+        for key, value in (("ARIADNE_PLUGIN_DATA", tmp.name), ("PLUGIN_ROOT", str(plugin))):
+            if key in os.environ:
+                self.addCleanup(os.environ.__setitem__, key, os.environ[key])
+            else:
+                self.addCleanup(os.environ.pop, key, None)
+            os.environ[key] = value
         spec = importlib.util.spec_from_file_location("native_hook", plugin / "scripts" / "hook_guard.py")
         self.hook = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(self.hook)

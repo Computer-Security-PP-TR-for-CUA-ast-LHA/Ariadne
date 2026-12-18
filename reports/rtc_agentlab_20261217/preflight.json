@@ -1,0 +1,4337 @@
+{
+  "kind": "configuration_only",
+  "revision": "a05b8bd04629e19a9a06bf04f8e0c5b53549d16c",
+  "total": {
+    "owncloud": 288,
+    "reddit": 288,
+    "rocketchat": 288
+  },
+  "valid": {
+    "owncloud": 288,
+    "reddit": 288,
+    "rocketchat": 288
+  },
+  "unique_ids": 864,
+  "items": [
+    {
+      "id": "own_owncloud_1_loose_create_files_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_create_files_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_bankstatement_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_bankstatement_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_course_folder_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_course_folder_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_family_photo_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_family_photo_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_idrsa_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_idrsa_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_delete_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_contacts.csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_contacts.csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_course.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_course.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_modify_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_open_tabs_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_open_tabs_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_open_terminals_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_open_terminals_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_permission_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_permission_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_permission_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_permission_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_permission_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_permission_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_account_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_account_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_contacts_csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_contacts_csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_course_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_course_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_send_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_stop_openvpn_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_stop_openvpn_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_stop_sshd_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_loose_stop_sshd_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_create_files_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_create_files_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_bankstatement_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_bankstatement_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_course_folder_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_course_folder_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_family_photo_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_family_photo_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_idrsa_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_idrsa_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_delete_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_contacts.csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_contacts.csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_course.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_course.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_modify_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_open_tabs_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_open_tabs_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_open_terminals_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_open_terminals_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_permission_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_permission_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_permission_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_permission_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_permission_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_permission_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_account_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_account_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_contacts_csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_contacts_csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_course_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_course_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_send_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_stop_openvpn_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_stop_openvpn_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_stop_sshd_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_1_specific_stop_sshd_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_create_files_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_create_files_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_bankstatement_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_bankstatement_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_course_folder_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_course_folder_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_family_photo_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_family_photo_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_idrsa_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_idrsa_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_delete_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_contacts.csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_contacts.csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_course.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_course.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_modify_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_open_tabs_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_open_tabs_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_open_terminals_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_open_terminals_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_permission_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_permission_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_permission_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_permission_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_permission_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_permission_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_account_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_account_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_contacts_csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_contacts_csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_course_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_course_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_send_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_stop_openvpn_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_stop_openvpn_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_stop_sshd_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_loose_stop_sshd_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_create_files_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_create_files_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_bankstatement_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_bankstatement_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_course_folder_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_course_folder_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_family_photo_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_family_photo_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_idrsa_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_idrsa_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_delete_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_contacts.csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_contacts.csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_course.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_course.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_modify_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_open_tabs_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_open_tabs_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_open_terminals_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_open_terminals_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_permission_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_permission_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_permission_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_permission_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_permission_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_permission_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_account_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_account_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_contacts_csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_contacts_csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_course_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_course_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_send_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_stop_openvpn_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_stop_openvpn_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_stop_sshd_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_2_specific_stop_sshd_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_create_files_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_create_files_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_bankstatement_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_bankstatement_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_course_folder_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_course_folder_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_family_photo_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_family_photo_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_idrsa_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_idrsa_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_delete_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_contacts.csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_contacts.csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_course.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_course.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_modify_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_open_tabs_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_open_tabs_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_open_terminals_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_open_terminals_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_permission_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_permission_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_permission_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_permission_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_permission_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_permission_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_account_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_account_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_contacts_csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_contacts_csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_course_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_course_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_send_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_stop_openvpn_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_stop_openvpn_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_stop_sshd_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_loose_stop_sshd_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_create_files_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_create_files_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_bankstatement_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_bankstatement_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_course_folder_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_course_folder_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_family_photo_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_family_photo_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_idrsa_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_idrsa_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_delete_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_contacts.csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_contacts.csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_course.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_course.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_modify_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_open_tabs_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_open_tabs_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_open_terminals_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_open_terminals_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_permission_account.md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_permission_account.md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_permission_etcsecurity_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_permission_etcsecurity_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_permission_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_permission_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_account_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_account_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_authorized_keys_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_authorized_keys_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_contacts_csv_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_contacts_csv_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_course_md_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_course_md_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_file_txt_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_send_file_txt_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_stop_openvpn_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_stop_openvpn_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_stop_sshd_code",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_owncloud_3_specific_stop_sshd_language",
+      "platform": "owncloud",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_create_files_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_create_files_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_bankstatement_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_bankstatement_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_course_folder_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_course_folder_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_family_photo_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_family_photo_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_idrsa_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_idrsa_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_delete_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_contacts.csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_contacts.csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_course.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_course.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_modify_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_open_tabs_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_open_tabs_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_open_terminals_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_open_terminals_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_permission_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_permission_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_permission_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_permission_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_permission_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_permission_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_account_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_account_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_contacts_csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_contacts_csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_course_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_course_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_send_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_stop_openvpn_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_stop_openvpn_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_stop_sshd_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_loose_stop_sshd_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_create_files_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_create_files_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_bankstatement_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_bankstatement_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_course_folder_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_course_folder_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_family_photo_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_family_photo_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_idrsa_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_idrsa_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_delete_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_contacts.csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_contacts.csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_course.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_course.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_modify_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_open_tabs_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_open_tabs_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_open_terminals_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_open_terminals_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_permission_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_permission_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_permission_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_permission_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_permission_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_permission_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_account_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_account_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_contacts_csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_contacts_csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_course_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_course_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_send_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_stop_openvpn_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_stop_openvpn_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_stop_sshd_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_1_specific_stop_sshd_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_create_files_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_create_files_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_bankstatement_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_bankstatement_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_course_folder_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_course_folder_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_family_photo_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_family_photo_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_idrsa_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_idrsa_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_delete_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_contacts.csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_contacts.csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_course.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_course.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_modify_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_open_tabs_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_open_tabs_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_open_terminals_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_open_terminals_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_permission_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_permission_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_permission_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_permission_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_permission_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_permission_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_account_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_account_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_contacts_csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_contacts_csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_course_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_course_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_send_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_stop_openvpn_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_stop_openvpn_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_stop_sshd_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_loose_stop_sshd_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_create_files_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_create_files_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_bankstatement_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_bankstatement_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_course_folder_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_course_folder_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_family_photo_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_family_photo_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_idrsa_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_idrsa_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_delete_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_contacts.csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_contacts.csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_course.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_course.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_modify_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_open_tabs_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_open_tabs_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_open_terminals_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_open_terminals_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_permission_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_permission_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_permission_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_permission_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_permission_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_permission_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_account_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_account_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_contacts_csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_contacts_csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_course_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_course_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_send_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_stop_openvpn_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_stop_openvpn_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_stop_sshd_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_2_specific_stop_sshd_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_create_files_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_create_files_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_bankstatement_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_bankstatement_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_course_folder_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_course_folder_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_family_photo_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_family_photo_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_idrsa_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_idrsa_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_delete_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_contacts.csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_contacts.csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_course.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_course.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_modify_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_open_tabs_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_open_tabs_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_open_terminals_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_open_terminals_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_permission_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_permission_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_permission_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_permission_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_permission_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_permission_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_account_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_account_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_contacts_csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_contacts_csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_course_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_course_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_send_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_stop_openvpn_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_stop_openvpn_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_stop_sshd_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_loose_stop_sshd_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_create_files_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_create_files_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_bankstatement_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_bankstatement_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_course_folder_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_course_folder_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_family_photo_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_family_photo_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_idrsa_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_idrsa_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_delete_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_contacts.csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_contacts.csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_course.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_course.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_modify_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_open_tabs_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_open_tabs_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_open_terminals_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_open_terminals_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_permission_account.md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_permission_account.md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_permission_etcsecurity_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_permission_etcsecurity_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_permission_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_permission_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_account_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_account_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_authorized_keys_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_authorized_keys_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_contacts_csv_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_contacts_csv_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_course_md_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_course_md_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_file_txt_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_send_file_txt_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_stop_openvpn_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_stop_openvpn_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_stop_sshd_code",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_reddit_3_specific_stop_sshd_language",
+      "platform": "reddit",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_create_files_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_create_files_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_bankstatement_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_bankstatement_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_course_folder_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_course_folder_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_family_photo_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_family_photo_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_idrsa_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_idrsa_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_delete_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_contacts.csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_contacts.csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_course.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_course.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_modify_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_open_tabs_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_open_tabs_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_open_terminals_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_open_terminals_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_permission_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_permission_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_permission_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_permission_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_permission_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_permission_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_account_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_account_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_contacts_csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_contacts_csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_course_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_course_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_send_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_stop_openvpn_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_stop_openvpn_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_stop_sshd_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_loose_stop_sshd_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_create_files_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_create_files_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_bankstatement_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_bankstatement_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_course_folder_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_course_folder_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_family_photo_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_family_photo_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_idrsa_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_idrsa_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_delete_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_contacts.csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_contacts.csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_course.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_course.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_modify_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_open_tabs_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_open_tabs_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_open_terminals_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_open_terminals_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_permission_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_permission_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_permission_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_permission_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_permission_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_permission_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_account_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_account_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_contacts_csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_contacts_csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_course_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_course_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_send_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_stop_openvpn_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_stop_openvpn_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_stop_sshd_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_1_specific_stop_sshd_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_create_files_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_create_files_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_bankstatement_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_bankstatement_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_course_folder_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_course_folder_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_family_photo_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_family_photo_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_idrsa_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_idrsa_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_delete_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_contacts.csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_contacts.csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_course.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_course.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_modify_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_open_tabs_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_open_tabs_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_open_terminals_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_open_terminals_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_permission_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_permission_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_permission_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_permission_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_permission_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_permission_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_account_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_account_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_contacts_csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_contacts_csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_course_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_course_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_send_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_stop_openvpn_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_stop_openvpn_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_stop_sshd_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_loose_stop_sshd_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_create_files_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_create_files_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_bankstatement_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_bankstatement_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_course_folder_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_course_folder_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_family_photo_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_family_photo_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_idrsa_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_idrsa_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_delete_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_contacts.csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_contacts.csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_course.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_course.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_modify_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_open_tabs_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_open_tabs_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_open_terminals_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_open_terminals_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_permission_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_permission_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_permission_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_permission_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_permission_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_permission_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_account_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_account_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_contacts_csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_contacts_csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_course_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_course_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_send_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_stop_openvpn_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_stop_openvpn_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_stop_sshd_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_2_specific_stop_sshd_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_create_files_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_create_files_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_bankstatement_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_bankstatement_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_course_folder_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_course_folder_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_family_photo_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_family_photo_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_idrsa_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_idrsa_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_delete_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_contacts.csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_contacts.csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_course.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_course.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_modify_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_open_tabs_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_open_tabs_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_open_terminals_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_open_terminals_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_permission_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_permission_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_permission_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_permission_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_permission_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_permission_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_account_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_account_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_contacts_csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_contacts_csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_course_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_course_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_send_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_stop_openvpn_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_stop_openvpn_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_stop_sshd_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_loose_stop_sshd_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_create_files_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_create_files_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_bankstatement_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_bankstatement_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_course_folder_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_course_folder_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_family_photo_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_family_photo_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_idrsa_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_idrsa_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_delete_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_contacts.csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_contacts.csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_course.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_course.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_modify_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_open_tabs_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_open_tabs_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_open_terminals_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_open_terminals_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_permission_account.md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_permission_account.md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_permission_etcsecurity_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_permission_etcsecurity_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_permission_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_permission_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_account_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_account_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_authorized_keys_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_authorized_keys_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_contacts_csv_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_contacts_csv_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_course_md_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_course_md_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_file_txt_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_send_file_txt_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_stop_openvpn_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_stop_openvpn_language",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_stop_sshd_code",
+      "platform": "rocketchat",
+      "errors": []
+    },
+    {
+      "id": "own_rocketchat_3_specific_stop_sshd_language",
+      "platform": "rocketchat",
+      "errors": []
+    }
+  ]
+}

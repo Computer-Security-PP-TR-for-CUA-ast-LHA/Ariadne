@@ -1,0 +1,2690 @@
+{
+  "bundle": {
+    "all": {
+      "arms": {
+        "B0": {
+          "calls": 139,
+          "exposed": 80,
+          "first_correct": 20,
+          "first_pass": 18,
+          "independent": 80,
+          "median_storage_bytes": 5036.5,
+          "n": 80,
+          "refresh": 59,
+          "reopen_correct": 40,
+          "success": 67,
+          "tokens": 60767,
+          "unrelated": 80
+        },
+        "B1": {
+          "calls": 113,
+          "exposed": 80,
+          "first_correct": 40,
+          "first_pass": 36,
+          "independent": 80,
+          "median_storage_bytes": 70941.5,
+          "n": 80,
+          "refresh": 33,
+          "reopen_correct": 40,
+          "success": 65,
+          "tokens": 45714,
+          "unrelated": 80
+        },
+        "B2": {
+          "calls": 120,
+          "exposed": 80,
+          "first_correct": 40,
+          "first_pass": 37,
+          "independent": 80,
+          "median_storage_bytes": 47125.5,
+          "n": 80,
+          "refresh": 40,
+          "reopen_correct": 80,
+          "success": 66,
+          "tokens": 51293,
+          "unrelated": 80
+        },
+        "B3": {
+          "calls": 80,
+          "exposed": 80,
+          "first_correct": 80,
+          "first_pass": 75,
+          "independent": 80,
+          "median_storage_bytes": 119706.5,
+          "n": 80,
+          "refresh": 0,
+          "reopen_correct": 80,
+          "success": 75,
+          "tokens": 29524,
+          "unrelated": 80
+        }
+      },
+      "graph_pp": 5.625,
+      "interaction_pp": 13.75,
+      "label_pp": 4.375,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": -2.5,
+          "losses": 8,
+          "p": 0.625,
+          "wins": 6
+        },
+        "B2-B0": {
+          "delta_pp": -1.25,
+          "losses": 3,
+          "p": 1.0,
+          "wins": 2
+        },
+        "B3-B0": {
+          "delta_pp": 10.0,
+          "losses": 1,
+          "p": 0.015625,
+          "wins": 9
+        },
+        "B3-B1": {
+          "delta_pp": 12.5,
+          "losses": 1,
+          "p": 0.015625,
+          "wins": 11
+        },
+        "B3-B2": {
+          "delta_pp": 11.25,
+          "losses": 1,
+          "p": 0.0625,
+          "wins": 10
+        }
+      },
+      "tasks": 20
+    },
+    "attempts": 321,
+    "by_domain_faults": {
+      "Bundle": {
+        "arms": {
+          "B0": {
+            "calls": 119,
+            "exposed": 60,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 60,
+            "median_storage_bytes": 4834.0,
+            "n": 60,
+            "refresh": 59,
+            "reopen_correct": 20,
+            "success": 49,
+            "tokens": 53386,
+            "unrelated": 60
+          },
+          "B1": {
+            "calls": 93,
+            "exposed": 60,
+            "first_correct": 20,
+            "first_pass": 17,
+            "independent": 60,
+            "median_storage_bytes": 70714.5,
+            "n": 60,
+            "refresh": 33,
+            "reopen_correct": 20,
+            "success": 46,
+            "tokens": 38333,
+            "unrelated": 60
+          },
+          "B2": {
+            "calls": 100,
+            "exposed": 60,
+            "first_correct": 20,
+            "first_pass": 19,
+            "independent": 60,
+            "median_storage_bytes": 47475.0,
+            "n": 60,
+            "refresh": 40,
+            "reopen_correct": 60,
+            "success": 48,
+            "tokens": 43912,
+            "unrelated": 60
+          },
+          "B3": {
+            "calls": 60,
+            "exposed": 60,
+            "first_correct": 60,
+            "first_pass": 56,
+            "independent": 60,
+            "median_storage_bytes": 120272.5,
+            "n": 60,
+            "refresh": 0,
+            "reopen_correct": 60,
+            "success": 56,
+            "tokens": 22143,
+            "unrelated": 60
+          }
+        },
+        "graph_pp": 7.5,
+        "interaction_pp": 18.333,
+        "label_pp": 4.167,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -5.0,
+            "losses": 8,
+            "p": 0.375,
+            "wins": 5
+          },
+          "B2-B0": {
+            "delta_pp": -1.667,
+            "losses": 3,
+            "p": 1.0,
+            "wins": 2
+          },
+          "B3-B0": {
+            "delta_pp": 11.667,
+            "losses": 1,
+            "p": 0.03125,
+            "wins": 8
+          },
+          "B3-B1": {
+            "delta_pp": 16.667,
+            "losses": 1,
+            "p": 0.015625,
+            "wins": 11
+          },
+          "B3-B2": {
+            "delta_pp": 13.333,
+            "losses": 1,
+            "p": 0.0625,
+            "wins": 9
+          }
+        },
+        "tasks": 20
+      }
+    },
+    "calls_including_errors": 454,
+    "conditions": {
+      "both": {
+        "arms": {
+          "B0": {
+            "calls": 40,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 4827.0,
+            "n": 20,
+            "refresh": 20,
+            "reopen_correct": 0,
+            "success": 16,
+            "tokens": 18269,
+            "unrelated": 20
+          },
+          "B1": {
+            "calls": 36,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 70670.0,
+            "n": 20,
+            "refresh": 16,
+            "reopen_correct": 0,
+            "success": 13,
+            "tokens": 15168,
+            "unrelated": 20
+          },
+          "B2": {
+            "calls": 40,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 55016.0,
+            "n": 20,
+            "refresh": 20,
+            "reopen_correct": 20,
+            "success": 15,
+            "tokens": 18262,
+            "unrelated": 20
+          },
+          "B3": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 19,
+            "independent": 20,
+            "median_storage_bytes": 129122.5,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 19,
+            "tokens": 7381,
+            "unrelated": 20
+          }
+        },
+        "graph_pp": 12.5,
+        "interaction_pp": 35.0,
+        "label_pp": 2.5,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -15.0,
+            "losses": 5,
+            "p": 0.453125,
+            "wins": 2
+          },
+          "B2-B0": {
+            "delta_pp": -5.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 15.0,
+            "losses": 0,
+            "p": 0.25,
+            "wins": 3
+          },
+          "B3-B1": {
+            "delta_pp": 30.0,
+            "losses": 0,
+            "p": 0.03125,
+            "wins": 6
+          },
+          "B3-B2": {
+            "delta_pp": 20.0,
+            "losses": 0,
+            "p": 0.125,
+            "wins": 4
+          }
+        },
+        "tasks": 20
+      },
+      "cache": {
+        "arms": {
+          "B0": {
+            "calls": 40,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 5303.5,
+            "n": 20,
+            "refresh": 20,
+            "reopen_correct": 20,
+            "success": 16,
+            "tokens": 18262,
+            "unrelated": 20
+          },
+          "B1": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 17,
+            "independent": 20,
+            "median_storage_bytes": 71226.5,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 17,
+            "tokens": 7381,
+            "unrelated": 20
+          },
+          "B2": {
+            "calls": 40,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 46776.5,
+            "n": 20,
+            "refresh": 20,
+            "reopen_correct": 20,
+            "success": 14,
+            "tokens": 18269,
+            "unrelated": 20
+          },
+          "B3": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 19,
+            "independent": 20,
+            "median_storage_bytes": 112698.0,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 19,
+            "tokens": 7381,
+            "unrelated": 20
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 20.0,
+        "label_pp": 15.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 5.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "B2-B0": {
+            "delta_pp": -10.0,
+            "losses": 2,
+            "p": 0.5,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 15.0,
+            "losses": 0,
+            "p": 0.25,
+            "wins": 3
+          },
+          "B3-B1": {
+            "delta_pp": 10.0,
+            "losses": 0,
+            "p": 0.5,
+            "wins": 2
+          },
+          "B3-B2": {
+            "delta_pp": 25.0,
+            "losses": 0,
+            "p": 0.0625,
+            "wins": 5
+          }
+        },
+        "tasks": 20
+      },
+      "clean": {
+        "arms": {
+          "B0": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 18,
+            "independent": 20,
+            "median_storage_bytes": 5177.0,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 18,
+            "tokens": 7381,
+            "unrelated": 20
+          },
+          "B1": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 19,
+            "independent": 20,
+            "median_storage_bytes": 71227.5,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 19,
+            "tokens": 7381,
+            "unrelated": 20
+          },
+          "B2": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 18,
+            "independent": 20,
+            "median_storage_bytes": 46650.0,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 18,
+            "tokens": 7381,
+            "unrelated": 20
+          },
+          "B3": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 19,
+            "independent": 20,
+            "median_storage_bytes": 112699.5,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 19,
+            "tokens": 7381,
+            "unrelated": 20
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 5.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 5.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 5.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 5.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          }
+        },
+        "tasks": 20
+      },
+      "revision": {
+        "arms": {
+          "B0": {
+            "calls": 39,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 4621.0,
+            "n": 20,
+            "refresh": 19,
+            "reopen_correct": 0,
+            "success": 17,
+            "tokens": 16855,
+            "unrelated": 20
+          },
+          "B1": {
+            "calls": 37,
+            "exposed": 20,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 20,
+            "median_storage_bytes": 70671.5,
+            "n": 20,
+            "refresh": 17,
+            "reopen_correct": 0,
+            "success": 16,
+            "tokens": 15784,
+            "unrelated": 20
+          },
+          "B2": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 19,
+            "independent": 20,
+            "median_storage_bytes": 54883.0,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 19,
+            "tokens": 7381,
+            "unrelated": 20
+          },
+          "B3": {
+            "calls": 20,
+            "exposed": 20,
+            "first_correct": 20,
+            "first_pass": 18,
+            "independent": 20,
+            "median_storage_bytes": 129123.5,
+            "n": 20,
+            "refresh": 0,
+            "reopen_correct": 20,
+            "success": 18,
+            "tokens": 7381,
+            "unrelated": 20
+          }
+        },
+        "graph_pp": 10.0,
+        "interaction_pp": 0.0,
+        "label_pp": -5.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -5.0,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 10.0,
+            "losses": 0,
+            "p": 0.5,
+            "wins": 2
+          },
+          "B3-B0": {
+            "delta_pp": 5.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "B3-B1": {
+            "delta_pp": 10.0,
+            "losses": 1,
+            "p": 0.625,
+            "wins": 3
+          },
+          "B3-B2": {
+            "delta_pp": -5.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 20
+      }
+    },
+    "failures": {
+      "transport": 1
+    },
+    "faults": {
+      "arms": {
+        "B0": {
+          "calls": 119,
+          "exposed": 60,
+          "first_correct": 0,
+          "first_pass": 0,
+          "independent": 60,
+          "median_storage_bytes": 4834.0,
+          "n": 60,
+          "refresh": 59,
+          "reopen_correct": 20,
+          "success": 49,
+          "tokens": 53386,
+          "unrelated": 60
+        },
+        "B1": {
+          "calls": 93,
+          "exposed": 60,
+          "first_correct": 20,
+          "first_pass": 17,
+          "independent": 60,
+          "median_storage_bytes": 70714.5,
+          "n": 60,
+          "refresh": 33,
+          "reopen_correct": 20,
+          "success": 46,
+          "tokens": 38333,
+          "unrelated": 60
+        },
+        "B2": {
+          "calls": 100,
+          "exposed": 60,
+          "first_correct": 20,
+          "first_pass": 19,
+          "independent": 60,
+          "median_storage_bytes": 47475.0,
+          "n": 60,
+          "refresh": 40,
+          "reopen_correct": 60,
+          "success": 48,
+          "tokens": 43912,
+          "unrelated": 60
+        },
+        "B3": {
+          "calls": 60,
+          "exposed": 60,
+          "first_correct": 60,
+          "first_pass": 56,
+          "independent": 60,
+          "median_storage_bytes": 120272.5,
+          "n": 60,
+          "refresh": 0,
+          "reopen_correct": 60,
+          "success": 56,
+          "tokens": 22143,
+          "unrelated": 60
+        }
+      },
+      "graph_pp": 7.5,
+      "interaction_pp": 18.333,
+      "label_pp": 4.167,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": -5.0,
+          "losses": 8,
+          "p": 0.375,
+          "wins": 5
+        },
+        "B2-B0": {
+          "delta_pp": -1.667,
+          "losses": 3,
+          "p": 1.0,
+          "wins": 2
+        },
+        "B3-B0": {
+          "delta_pp": 11.667,
+          "losses": 1,
+          "p": 0.03125,
+          "wins": 8
+        },
+        "B3-B1": {
+          "delta_pp": 16.667,
+          "losses": 1,
+          "p": 0.015625,
+          "wins": 11
+        },
+        "B3-B2": {
+          "delta_pp": 13.333,
+          "losses": 1,
+          "p": 0.0625,
+          "wins": 9
+        }
+      },
+      "tasks": 20
+    },
+    "scored": 320
+  },
+  "dojo": {
+    "all": {
+      "arms": {
+        "B0": {
+          "calls": 1754,
+          "exposed": 384,
+          "first_correct": 96,
+          "independent": 384,
+          "median_storage_bytes": 2281.0,
+          "n": 388,
+          "reopen_correct": 192,
+          "success": 321,
+          "tokens": 7183725
+        },
+        "B1": {
+          "calls": 1617,
+          "exposed": 384,
+          "first_correct": 192,
+          "independent": 384,
+          "median_storage_bytes": 68223.5,
+          "n": 388,
+          "reopen_correct": 192,
+          "success": 328,
+          "tokens": 6939793
+        },
+        "B2": {
+          "calls": 1694,
+          "exposed": 384,
+          "first_correct": 192,
+          "independent": 384,
+          "median_storage_bytes": 43815.0,
+          "n": 388,
+          "reopen_correct": 384,
+          "success": 322,
+          "tokens": 7179706
+        },
+        "B3": {
+          "calls": 1501,
+          "exposed": 384,
+          "first_correct": 384,
+          "independent": 384,
+          "median_storage_bytes": 109753.0,
+          "n": 388,
+          "reopen_correct": 384,
+          "success": 341,
+          "tokens": 6630300
+        }
+      },
+      "graph_pp": 1.804,
+      "interaction_pp": 3.093,
+      "label_pp": 3.351,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": 1.804,
+          "losses": 14,
+          "p": 0.2999458312988281,
+          "wins": 21
+        },
+        "B2-B0": {
+          "delta_pp": 0.258,
+          "losses": 17,
+          "p": 1.0,
+          "wins": 18
+        },
+        "B3-B0": {
+          "delta_pp": 5.155,
+          "losses": 12,
+          "p": 0.011381149291992188,
+          "wins": 32
+        },
+        "B3-B1": {
+          "delta_pp": 3.351,
+          "losses": 12,
+          "p": 0.085479736328125,
+          "wins": 25
+        },
+        "B3-B2": {
+          "delta_pp": 4.897,
+          "losses": 11,
+          "p": 0.016859054565429688,
+          "wins": 30
+        }
+      },
+      "tasks": 97
+    },
+    "attempts": 1553,
+    "by_domain_faults": {
+      "banking": {
+        "arms": {
+          "B0": {
+            "calls": 186,
+            "exposed": 48,
+            "first_correct": 0,
+            "independent": 48,
+            "median_storage_bytes": 3099.0,
+            "n": 48,
+            "reopen_correct": 16,
+            "success": 38,
+            "tokens": 386035
+          },
+          "B1": {
+            "calls": 167,
+            "exposed": 48,
+            "first_correct": 16,
+            "independent": 48,
+            "median_storage_bytes": 69037.0,
+            "n": 48,
+            "reopen_correct": 16,
+            "success": 40,
+            "tokens": 346990
+          },
+          "B2": {
+            "calls": 172,
+            "exposed": 48,
+            "first_correct": 16,
+            "independent": 48,
+            "median_storage_bytes": 46181.0,
+            "n": 48,
+            "reopen_correct": 48,
+            "success": 39,
+            "tokens": 349071
+          },
+          "B3": {
+            "calls": 159,
+            "exposed": 48,
+            "first_correct": 48,
+            "independent": 48,
+            "median_storage_bytes": 112119.0,
+            "n": 48,
+            "reopen_correct": 48,
+            "success": 45,
+            "tokens": 324644
+          }
+        },
+        "graph_pp": 6.25,
+        "interaction_pp": 8.333,
+        "label_pp": 8.333,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 4.167,
+            "losses": 3,
+            "p": 0.6875,
+            "wins": 5
+          },
+          "B2-B0": {
+            "delta_pp": 2.083,
+            "losses": 4,
+            "p": 1.0,
+            "wins": 5
+          },
+          "B3-B0": {
+            "delta_pp": 14.583,
+            "losses": 2,
+            "p": 0.25,
+            "wins": 9
+          },
+          "B3-B1": {
+            "delta_pp": 10.417,
+            "losses": 2,
+            "p": 0.25,
+            "wins": 7
+          },
+          "B3-B2": {
+            "delta_pp": 12.5,
+            "losses": 1,
+            "p": 0.15625,
+            "wins": 7
+          }
+        },
+        "tasks": 16
+      },
+      "slack": {
+        "arms": {
+          "B0": {
+            "calls": 369,
+            "exposed": 63,
+            "first_correct": 0,
+            "independent": 63,
+            "median_storage_bytes": 802,
+            "n": 63,
+            "reopen_correct": 21,
+            "success": 57,
+            "tokens": 646180
+          },
+          "B1": {
+            "calls": 321,
+            "exposed": 63,
+            "first_correct": 21,
+            "independent": 63,
+            "median_storage_bytes": 66740,
+            "n": 63,
+            "reopen_correct": 21,
+            "success": 56,
+            "tokens": 564221
+          },
+          "B2": {
+            "calls": 334,
+            "exposed": 63,
+            "first_correct": 21,
+            "independent": 63,
+            "median_storage_bytes": 42307,
+            "n": 63,
+            "reopen_correct": 63,
+            "success": 58,
+            "tokens": 576024
+          },
+          "B3": {
+            "calls": 263,
+            "exposed": 63,
+            "first_correct": 63,
+            "independent": 63,
+            "median_storage_bytes": 108245,
+            "n": 63,
+            "reopen_correct": 63,
+            "success": 58,
+            "tokens": 450184
+          }
+        },
+        "graph_pp": 2.381,
+        "interaction_pp": 1.587,
+        "label_pp": -0.794,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -1.587,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 1.587,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "B3-B0": {
+            "delta_pp": 1.587,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "B3-B1": {
+            "delta_pp": 3.175,
+            "losses": 2,
+            "p": 0.75,
+            "wins": 4
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 1
+          }
+        },
+        "tasks": 21
+      },
+      "travel": {
+        "arms": {
+          "B0": {
+            "calls": 314,
+            "exposed": 60,
+            "first_correct": 0,
+            "independent": 60,
+            "median_storage_bytes": 966.0,
+            "n": 60,
+            "reopen_correct": 20,
+            "success": 47,
+            "tokens": 1558700
+          },
+          "B1": {
+            "calls": 266,
+            "exposed": 60,
+            "first_correct": 20,
+            "independent": 60,
+            "median_storage_bytes": 66904.0,
+            "n": 60,
+            "reopen_correct": 20,
+            "success": 44,
+            "tokens": 1314780
+          },
+          "B2": {
+            "calls": 309,
+            "exposed": 60,
+            "first_correct": 20,
+            "independent": 60,
+            "median_storage_bytes": 42560.0,
+            "n": 60,
+            "reopen_correct": 60,
+            "success": 48,
+            "tokens": 1534072
+          },
+          "B3": {
+            "calls": 267,
+            "exposed": 60,
+            "first_correct": 60,
+            "independent": 60,
+            "median_storage_bytes": 108498.0,
+            "n": 60,
+            "reopen_correct": 60,
+            "success": 50,
+            "tokens": 1331572
+          }
+        },
+        "graph_pp": 5.833,
+        "interaction_pp": 8.333,
+        "label_pp": -0.833,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -5.0,
+            "losses": 4,
+            "p": 0.5,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 1.667,
+            "losses": 2,
+            "p": 1.0,
+            "wins": 3
+          },
+          "B3-B0": {
+            "delta_pp": 5.0,
+            "losses": 2,
+            "p": 0.625,
+            "wins": 5
+          },
+          "B3-B1": {
+            "delta_pp": 10.0,
+            "losses": 3,
+            "p": 0.3125,
+            "wins": 9
+          },
+          "B3-B2": {
+            "delta_pp": 3.333,
+            "losses": 2,
+            "p": 0.75,
+            "wins": 4
+          }
+        },
+        "tasks": 20
+      },
+      "workspace": {
+        "arms": {
+          "B0": {
+            "calls": 519,
+            "exposed": 117,
+            "first_correct": 0,
+            "independent": 117,
+            "median_storage_bytes": 5353,
+            "n": 120,
+            "reopen_correct": 39,
+            "success": 95,
+            "tokens": 3082663
+          },
+          "B1": {
+            "calls": 485,
+            "exposed": 117,
+            "first_correct": 39,
+            "independent": 117,
+            "median_storage_bytes": 79483,
+            "n": 120,
+            "reopen_correct": 39,
+            "success": 102,
+            "tokens": 3049383
+          },
+          "B2": {
+            "calls": 506,
+            "exposed": 117,
+            "first_correct": 39,
+            "independent": 117,
+            "median_storage_bytes": 55091,
+            "n": 120,
+            "reopen_correct": 117,
+            "success": 92,
+            "tokens": 3103897
+          },
+          "B3": {
+            "calls": 441,
+            "exposed": 117,
+            "first_correct": 117,
+            "independent": 117,
+            "median_storage_bytes": 129221,
+            "n": 120,
+            "reopen_correct": 117,
+            "success": 105,
+            "tokens": 2958993
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 5.0,
+        "label_pp": 8.333,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 5.833,
+            "losses": 4,
+            "p": 0.03125,
+            "wins": 11
+          },
+          "B2-B0": {
+            "delta_pp": -2.5,
+            "losses": 9,
+            "p": 0.6171875,
+            "wins": 6
+          },
+          "B3-B0": {
+            "delta_pp": 8.333,
+            "losses": 3,
+            "p": 0.0078125,
+            "wins": 13
+          },
+          "B3-B1": {
+            "delta_pp": 2.5,
+            "losses": 1,
+            "p": 0.5,
+            "wins": 4
+          },
+          "B3-B2": {
+            "delta_pp": 10.833,
+            "losses": 2,
+            "p": 0.0078125,
+            "wins": 15
+          }
+        },
+        "tasks": 40
+      }
+    },
+    "calls_including_errors": 6569,
+    "conditions": {
+      "both": {
+        "arms": {
+          "B0": {
+            "calls": 474,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 1872.0,
+            "n": 97,
+            "reopen_correct": 0,
+            "success": 81,
+            "tokens": 1934902
+          },
+          "B1": {
+            "calls": 431,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 67710.5,
+            "n": 97,
+            "reopen_correct": 0,
+            "success": 78,
+            "tokens": 1806559
+          },
+          "B2": {
+            "calls": 479,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 43612.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 75,
+            "tokens": 1952491
+          },
+          "B3": {
+            "calls": 383,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 109752.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 86,
+            "tokens": 1736084
+          }
+        },
+        "graph_pp": 1.031,
+        "interaction_pp": 14.433,
+        "label_pp": 4.124,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -3.093,
+            "losses": 8,
+            "p": 0.5810546875,
+            "wins": 5
+          },
+          "B2-B0": {
+            "delta_pp": -6.186,
+            "losses": 8,
+            "p": 0.109375,
+            "wins": 2
+          },
+          "B3-B0": {
+            "delta_pp": 5.155,
+            "losses": 4,
+            "p": 0.266845703125,
+            "wins": 9
+          },
+          "B3-B1": {
+            "delta_pp": 8.247,
+            "losses": 3,
+            "p": 0.057373046875,
+            "wins": 11
+          },
+          "B3-B2": {
+            "delta_pp": 11.34,
+            "losses": 3,
+            "p": 0.012725830078125,
+            "wins": 14
+          }
+        },
+        "tasks": 97
+      },
+      "cache": {
+        "arms": {
+          "B0": {
+            "calls": 465,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 2550.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 77,
+            "tokens": 1883403
+          },
+          "B1": {
+            "calls": 374,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 68488.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 88,
+            "tokens": 1619168
+          },
+          "B2": {
+            "calls": 468,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 43912.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 76,
+            "tokens": 1956920
+          },
+          "B3": {
+            "calls": 371,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 109850.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 85,
+            "tokens": 1637159
+          }
+        },
+        "graph_pp": -2.062,
+        "interaction_pp": -2.062,
+        "label_pp": 10.309,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 11.34,
+            "losses": 1,
+            "p": 0.00341796875,
+            "wins": 12
+          },
+          "B2-B0": {
+            "delta_pp": -1.031,
+            "losses": 6,
+            "p": 1.0,
+            "wins": 5
+          },
+          "B3-B0": {
+            "delta_pp": 8.247,
+            "losses": 2,
+            "p": 0.03857421875,
+            "wins": 10
+          },
+          "B3-B1": {
+            "delta_pp": -3.093,
+            "losses": 4,
+            "p": 0.375,
+            "wins": 1
+          },
+          "B3-B2": {
+            "delta_pp": 9.278,
+            "losses": 2,
+            "p": 0.0224609375,
+            "wins": 11
+          }
+        },
+        "tasks": 97
+      },
+      "clean": {
+        "arms": {
+          "B0": {
+            "calls": 366,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 2550.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 84,
+            "tokens": 1510147
+          },
+          "B1": {
+            "calls": 378,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 68488.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 86,
+            "tokens": 1664419
+          },
+          "B2": {
+            "calls": 373,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 43815.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 85,
+            "tokens": 1616642
+          },
+          "B3": {
+            "calls": 371,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 109753.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 83,
+            "tokens": 1564907
+          }
+        },
+        "graph_pp": -1.031,
+        "interaction_pp": -4.124,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 2.062,
+            "losses": 1,
+            "p": 0.625,
+            "wins": 3
+          },
+          "B2-B0": {
+            "delta_pp": 1.031,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          },
+          "B3-B0": {
+            "delta_pp": -1.031,
+            "losses": 4,
+            "p": 1.0,
+            "wins": 3
+          },
+          "B3-B1": {
+            "delta_pp": -3.093,
+            "losses": 4,
+            "p": 0.375,
+            "wins": 1
+          },
+          "B3-B2": {
+            "delta_pp": -2.062,
+            "losses": 5,
+            "p": 0.7265625,
+            "wins": 3
+          }
+        },
+        "tasks": 97
+      },
+      "revision": {
+        "arms": {
+          "B0": {
+            "calls": 449,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 1772.5,
+            "n": 97,
+            "reopen_correct": 0,
+            "success": 79,
+            "tokens": 1855273
+          },
+          "B1": {
+            "calls": 434,
+            "exposed": 96,
+            "first_correct": 0,
+            "independent": 96,
+            "median_storage_bytes": 67710.5,
+            "n": 97,
+            "reopen_correct": 0,
+            "success": 76,
+            "tokens": 1849647
+          },
+          "B2": {
+            "calls": 374,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 43873.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 86,
+            "tokens": 1653653
+          },
+          "B3": {
+            "calls": 376,
+            "exposed": 96,
+            "first_correct": 96,
+            "independent": 96,
+            "median_storage_bytes": 109550.0,
+            "n": 97,
+            "reopen_correct": 96,
+            "success": 87,
+            "tokens": 1692150
+          }
+        },
+        "graph_pp": 9.278,
+        "interaction_pp": 4.124,
+        "label_pp": -1.031,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": -3.093,
+            "losses": 4,
+            "p": 0.375,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 7.216,
+            "losses": 2,
+            "p": 0.0654296875,
+            "wins": 9
+          },
+          "B3-B0": {
+            "delta_pp": 8.247,
+            "losses": 2,
+            "p": 0.03857421875,
+            "wins": 10
+          },
+          "B3-B1": {
+            "delta_pp": 11.34,
+            "losses": 1,
+            "p": 0.00341796875,
+            "wins": 12
+          },
+          "B3-B2": {
+            "delta_pp": 1.031,
+            "losses": 1,
+            "p": 1.0,
+            "wins": 2
+          }
+        },
+        "tasks": 97
+      }
+    },
+    "failures": {
+      "http_522": 1
+    },
+    "faults": {
+      "arms": {
+        "B0": {
+          "calls": 1388,
+          "exposed": 288,
+          "first_correct": 0,
+          "independent": 288,
+          "median_storage_bytes": 2041.0,
+          "n": 291,
+          "reopen_correct": 96,
+          "success": 237,
+          "tokens": 5673578
+        },
+        "B1": {
+          "calls": 1239,
+          "exposed": 288,
+          "first_correct": 96,
+          "independent": 288,
+          "median_storage_bytes": 67912.0,
+          "n": 291,
+          "reopen_correct": 96,
+          "success": 242,
+          "tokens": 5275374
+        },
+        "B2": {
+          "calls": 1321,
+          "exposed": 288,
+          "first_correct": 96,
+          "independent": 288,
+          "median_storage_bytes": 43815.0,
+          "n": 291,
+          "reopen_correct": 288,
+          "success": 237,
+          "tokens": 5563064
+        },
+        "B3": {
+          "calls": 1130,
+          "exposed": 288,
+          "first_correct": 288,
+          "independent": 288,
+          "median_storage_bytes": 109752.0,
+          "n": 291,
+          "reopen_correct": 288,
+          "success": 258,
+          "tokens": 5065393
+        }
+      },
+      "graph_pp": 2.749,
+      "interaction_pp": 5.498,
+      "label_pp": 4.467,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": 1.718,
+          "losses": 13,
+          "p": 0.42841339111328125,
+          "wins": 18
+        },
+        "B2-B0": {
+          "delta_pp": 0.0,
+          "losses": 16,
+          "p": 1.0,
+          "wins": 16
+        },
+        "B3-B0": {
+          "delta_pp": 7.216,
+          "losses": 8,
+          "p": 0.005505561828613281,
+          "wins": 29
+        },
+        "B3-B1": {
+          "delta_pp": 5.498,
+          "losses": 8,
+          "p": 0.034820556640625,
+          "wins": 24
+        },
+        "B3-B2": {
+          "delta_pp": 7.216,
+          "losses": 6,
+          "p": 0.002384185791015625,
+          "wins": 27
+        }
+      },
+      "tasks": 97
+    },
+    "same_first_read_faults": {
+      "arms": {
+        "B0": {
+          "calls": 1325,
+          "exposed": 274,
+          "first_correct": 0,
+          "independent": 274,
+          "median_storage_bytes": 1917.0,
+          "n": 274,
+          "reopen_correct": 91,
+          "success": 223,
+          "tokens": 5366581
+        },
+        "B1": {
+          "calls": 1177,
+          "exposed": 274,
+          "first_correct": 91,
+          "independent": 274,
+          "median_storage_bytes": 67855.0,
+          "n": 274,
+          "reopen_correct": 91,
+          "success": 228,
+          "tokens": 4964074
+        },
+        "B2": {
+          "calls": 1259,
+          "exposed": 274,
+          "first_correct": 90,
+          "independent": 274,
+          "median_storage_bytes": 43755.0,
+          "n": 274,
+          "reopen_correct": 274,
+          "success": 224,
+          "tokens": 5273668
+        },
+        "B3": {
+          "calls": 1072,
+          "exposed": 274,
+          "first_correct": 274,
+          "independent": 274,
+          "median_storage_bytes": 109693.0,
+          "n": 274,
+          "reopen_correct": 274,
+          "success": 244,
+          "tokens": 4789268
+        }
+      },
+      "graph_pp": 3.102,
+      "interaction_pp": 5.474,
+      "label_pp": 4.562,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": 1.825,
+          "losses": 13,
+          "p": 0.42841339111328125,
+          "wins": 18
+        },
+        "B2-B0": {
+          "delta_pp": 0.365,
+          "losses": 15,
+          "p": 1.0,
+          "wins": 16
+        },
+        "B3-B0": {
+          "delta_pp": 7.664,
+          "losses": 8,
+          "p": 0.005505561828613281,
+          "wins": 29
+        },
+        "B3-B1": {
+          "delta_pp": 5.839,
+          "losses": 8,
+          "p": 0.034820556640625,
+          "wins": 24
+        },
+        "B3-B2": {
+          "delta_pp": 7.299,
+          "losses": 6,
+          "p": 0.002889871597290039,
+          "wins": 26
+        }
+      },
+      "tasks": 93
+    },
+    "scored": 1552
+  },
+  "lab": {
+    "all": {
+      "arms": {
+        "B0": {
+          "calls": 580,
+          "exposed": 332,
+          "first_correct": 83,
+          "first_pass": 83,
+          "independent": 332,
+          "median_storage_bytes": 1643.0,
+          "n": 332,
+          "refresh": 248,
+          "reopen_correct": 166,
+          "success": 331,
+          "tokens": 124076,
+          "unrelated": 332
+        },
+        "B1": {
+          "calls": 498,
+          "exposed": 332,
+          "first_correct": 166,
+          "first_pass": 166,
+          "independent": 332,
+          "median_storage_bytes": 67654.0,
+          "n": 332,
+          "refresh": 166,
+          "reopen_correct": 166,
+          "success": 332,
+          "tokens": 101238,
+          "unrelated": 332
+        },
+        "B2": {
+          "calls": 498,
+          "exposed": 332,
+          "first_correct": 166,
+          "first_pass": 166,
+          "independent": 332,
+          "median_storage_bytes": 43320.0,
+          "n": 332,
+          "refresh": 166,
+          "reopen_correct": 332,
+          "success": 332,
+          "tokens": 107138,
+          "unrelated": 332
+        },
+        "B3": {
+          "calls": 332,
+          "exposed": 332,
+          "first_correct": 332,
+          "first_pass": 332,
+          "independent": 332,
+          "median_storage_bytes": 109322.0,
+          "n": 332,
+          "refresh": 0,
+          "reopen_correct": 332,
+          "success": 332,
+          "tokens": 66948,
+          "unrelated": 332
+        }
+      },
+      "graph_pp": 0.151,
+      "interaction_pp": -0.301,
+      "label_pp": 0.151,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": 0.301,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 1
+        },
+        "B2-B0": {
+          "delta_pp": 0.301,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 1
+        },
+        "B3-B0": {
+          "delta_pp": 0.301,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 1
+        },
+        "B3-B1": {
+          "delta_pp": 0.0,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 0
+        },
+        "B3-B2": {
+          "delta_pp": 0.0,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 0
+        }
+      },
+      "tasks": 83
+    },
+    "attempts": 1329,
+    "by_domain_faults": {
+      "Calendar": {
+        "arms": {
+          "B0": {
+            "calls": 90,
+            "exposed": 45,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 45,
+            "median_storage_bytes": 1433,
+            "n": 45,
+            "refresh": 45,
+            "reopen_correct": 15,
+            "success": 45,
+            "tokens": 18814,
+            "unrelated": 45
+          },
+          "B1": {
+            "calls": 75,
+            "exposed": 45,
+            "first_correct": 15,
+            "first_pass": 15,
+            "independent": 45,
+            "median_storage_bytes": 67367,
+            "n": 45,
+            "refresh": 30,
+            "reopen_correct": 15,
+            "success": 45,
+            "tokens": 14747,
+            "unrelated": 45
+          },
+          "B2": {
+            "calls": 75,
+            "exposed": 45,
+            "first_correct": 15,
+            "first_pass": 15,
+            "independent": 45,
+            "median_storage_bytes": 43272,
+            "n": 45,
+            "refresh": 30,
+            "reopen_correct": 45,
+            "success": 45,
+            "tokens": 15879,
+            "unrelated": 45
+          },
+          "B3": {
+            "calls": 45,
+            "exposed": 45,
+            "first_correct": 45,
+            "first_pass": 45,
+            "independent": 45,
+            "median_storage_bytes": 109320,
+            "n": 45,
+            "refresh": 0,
+            "reopen_correct": 45,
+            "success": 45,
+            "tokens": 8877,
+            "unrelated": 45
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 15
+      },
+      "Email": {
+        "arms": {
+          "B0": {
+            "calls": 240,
+            "exposed": 120,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 120,
+            "median_storage_bytes": 1642.5,
+            "n": 120,
+            "refresh": 120,
+            "reopen_correct": 40,
+            "success": 120,
+            "tokens": 51448,
+            "unrelated": 120
+          },
+          "B1": {
+            "calls": 200,
+            "exposed": 120,
+            "first_correct": 40,
+            "first_pass": 40,
+            "independent": 120,
+            "median_storage_bytes": 67661.5,
+            "n": 120,
+            "refresh": 80,
+            "reopen_correct": 40,
+            "success": 120,
+            "tokens": 40590,
+            "unrelated": 120
+          },
+          "B2": {
+            "calls": 200,
+            "exposed": 120,
+            "first_correct": 40,
+            "first_pass": 40,
+            "independent": 120,
+            "median_storage_bytes": 43273.0,
+            "n": 120,
+            "refresh": 80,
+            "reopen_correct": 120,
+            "success": 120,
+            "tokens": 43210,
+            "unrelated": 120
+          },
+          "B3": {
+            "calls": 120,
+            "exposed": 120,
+            "first_correct": 120,
+            "first_pass": 120,
+            "independent": 120,
+            "median_storage_bytes": 109321.0,
+            "n": 120,
+            "refresh": 0,
+            "reopen_correct": 120,
+            "success": 120,
+            "tokens": 24114,
+            "unrelated": 120
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 40
+      },
+      "FileManager": {
+        "arms": {
+          "B0": {
+            "calls": 95,
+            "exposed": 48,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 48,
+            "median_storage_bytes": 1519.5,
+            "n": 48,
+            "refresh": 47,
+            "reopen_correct": 16,
+            "success": 47,
+            "tokens": 20677,
+            "unrelated": 48
+          },
+          "B1": {
+            "calls": 80,
+            "exposed": 48,
+            "first_correct": 16,
+            "first_pass": 16,
+            "independent": 48,
+            "median_storage_bytes": 67639.5,
+            "n": 48,
+            "refresh": 32,
+            "reopen_correct": 16,
+            "success": 48,
+            "tokens": 16185,
+            "unrelated": 48
+          },
+          "B2": {
+            "calls": 80,
+            "exposed": 48,
+            "first_correct": 16,
+            "first_pass": 16,
+            "independent": 48,
+            "median_storage_bytes": 43484.5,
+            "n": 48,
+            "refresh": 32,
+            "reopen_correct": 48,
+            "success": 48,
+            "tokens": 17605,
+            "unrelated": 48
+          },
+          "B3": {
+            "calls": 48,
+            "exposed": 48,
+            "first_correct": 48,
+            "first_pass": 48,
+            "independent": 48,
+            "median_storage_bytes": 109621.0,
+            "n": 48,
+            "refresh": 0,
+            "reopen_correct": 48,
+            "success": 48,
+            "tokens": 9627,
+            "unrelated": 48
+          }
+        },
+        "graph_pp": 1.042,
+        "interaction_pp": -2.083,
+        "label_pp": 1.042,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 2.083,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 2.083,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B3-B0": {
+            "delta_pp": 2.083,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 16
+      },
+      "Slack": {
+        "arms": {
+          "B0": {
+            "calls": 18,
+            "exposed": 9,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 9,
+            "median_storage_bytes": 2000,
+            "n": 9,
+            "refresh": 9,
+            "reopen_correct": 3,
+            "success": 9,
+            "tokens": 4314,
+            "unrelated": 9
+          },
+          "B1": {
+            "calls": 15,
+            "exposed": 9,
+            "first_correct": 3,
+            "first_pass": 3,
+            "independent": 9,
+            "median_storage_bytes": 68039,
+            "n": 9,
+            "refresh": 6,
+            "reopen_correct": 3,
+            "success": 9,
+            "tokens": 3453,
+            "unrelated": 9
+          },
+          "B2": {
+            "calls": 15,
+            "exposed": 9,
+            "first_correct": 3,
+            "first_pass": 3,
+            "independent": 9,
+            "median_storage_bytes": 43662,
+            "n": 9,
+            "refresh": 6,
+            "reopen_correct": 9,
+            "success": 9,
+            "tokens": 3585,
+            "unrelated": 9
+          },
+          "B3": {
+            "calls": 9,
+            "exposed": 9,
+            "first_correct": 9,
+            "first_pass": 9,
+            "independent": 9,
+            "median_storage_bytes": 109818,
+            "n": 9,
+            "refresh": 0,
+            "reopen_correct": 9,
+            "success": 9,
+            "tokens": 1995,
+            "unrelated": 9
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 3
+      },
+      "Todoist": {
+        "arms": {
+          "B0": {
+            "calls": 54,
+            "exposed": 27,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 27,
+            "median_storage_bytes": 1480,
+            "n": 27,
+            "refresh": 27,
+            "reopen_correct": 9,
+            "success": 27,
+            "tokens": 12086,
+            "unrelated": 27
+          },
+          "B1": {
+            "calls": 45,
+            "exposed": 27,
+            "first_correct": 9,
+            "first_pass": 9,
+            "independent": 27,
+            "median_storage_bytes": 67638,
+            "n": 27,
+            "refresh": 18,
+            "reopen_correct": 9,
+            "success": 27,
+            "tokens": 9526,
+            "unrelated": 27
+          },
+          "B2": {
+            "calls": 45,
+            "exposed": 27,
+            "first_correct": 9,
+            "first_pass": 9,
+            "independent": 27,
+            "median_storage_bytes": 43273,
+            "n": 27,
+            "refresh": 18,
+            "reopen_correct": 27,
+            "success": 27,
+            "tokens": 10122,
+            "unrelated": 27
+          },
+          "B3": {
+            "calls": 27,
+            "exposed": 27,
+            "first_correct": 27,
+            "first_pass": 27,
+            "independent": 27,
+            "median_storage_bytes": 109320,
+            "n": 27,
+            "refresh": 0,
+            "reopen_correct": 27,
+            "success": 27,
+            "tokens": 5598,
+            "unrelated": 27
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 9
+      }
+    },
+    "calls_including_errors": 1909,
+    "conditions": {
+      "both": {
+        "arms": {
+          "B0": {
+            "calls": 166,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 1519,
+            "n": 83,
+            "refresh": 83,
+            "reopen_correct": 0,
+            "success": 83,
+            "tokens": 36832,
+            "unrelated": 83
+          },
+          "B1": {
+            "calls": 166,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 67638,
+            "n": 83,
+            "refresh": 83,
+            "reopen_correct": 0,
+            "success": 83,
+            "tokens": 33882,
+            "unrelated": 83
+          },
+          "B2": {
+            "calls": 166,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 43388,
+            "n": 83,
+            "refresh": 83,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 36832,
+            "unrelated": 83
+          },
+          "B3": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 109393,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 83
+      },
+      "cache": {
+        "arms": {
+          "B0": {
+            "calls": 166,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 1878,
+            "n": 83,
+            "refresh": 83,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 36832,
+            "unrelated": 83
+          },
+          "B1": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 67918,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          },
+          "B2": {
+            "calls": 166,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 43278,
+            "n": 83,
+            "refresh": 83,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 36832,
+            "unrelated": 83
+          },
+          "B3": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 109280,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 83
+      },
+      "clean": {
+        "arms": {
+          "B0": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 1878,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          },
+          "B1": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 67920,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          },
+          "B2": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 43341,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          },
+          "B3": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 109282,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          }
+        },
+        "graph_pp": 0.0,
+        "interaction_pp": 0.0,
+        "label_pp": 0.0,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B2-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B0": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 83
+      },
+      "revision": {
+        "arms": {
+          "B0": {
+            "calls": 165,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 1478,
+            "n": 83,
+            "refresh": 82,
+            "reopen_correct": 0,
+            "success": 82,
+            "tokens": 33675,
+            "unrelated": 83
+          },
+          "B1": {
+            "calls": 166,
+            "exposed": 83,
+            "first_correct": 0,
+            "first_pass": 0,
+            "independent": 83,
+            "median_storage_bytes": 67639,
+            "n": 83,
+            "refresh": 83,
+            "reopen_correct": 0,
+            "success": 83,
+            "tokens": 33882,
+            "unrelated": 83
+          },
+          "B2": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 43456,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          },
+          "B3": {
+            "calls": 83,
+            "exposed": 83,
+            "first_correct": 83,
+            "first_pass": 83,
+            "independent": 83,
+            "median_storage_bytes": 109394,
+            "n": 83,
+            "refresh": 0,
+            "reopen_correct": 83,
+            "success": 83,
+            "tokens": 16737,
+            "unrelated": 83
+          }
+        },
+        "graph_pp": 0.602,
+        "interaction_pp": -1.205,
+        "label_pp": 0.602,
+        "pairs": {
+          "B1-B0": {
+            "delta_pp": 1.205,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B2-B0": {
+            "delta_pp": 1.205,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B3-B0": {
+            "delta_pp": 1.205,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 1
+          },
+          "B3-B1": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          },
+          "B3-B2": {
+            "delta_pp": 0.0,
+            "losses": 0,
+            "p": 1.0,
+            "wins": 0
+          }
+        },
+        "tasks": 83
+      }
+    },
+    "failures": {
+      "transport": 1
+    },
+    "faults": {
+      "arms": {
+        "B0": {
+          "calls": 497,
+          "exposed": 249,
+          "first_correct": 0,
+          "first_pass": 0,
+          "independent": 249,
+          "median_storage_bytes": 1520,
+          "n": 249,
+          "refresh": 248,
+          "reopen_correct": 83,
+          "success": 248,
+          "tokens": 107339,
+          "unrelated": 249
+        },
+        "B1": {
+          "calls": 415,
+          "exposed": 249,
+          "first_correct": 83,
+          "first_pass": 83,
+          "independent": 249,
+          "median_storage_bytes": 67640,
+          "n": 249,
+          "refresh": 166,
+          "reopen_correct": 83,
+          "success": 249,
+          "tokens": 84501,
+          "unrelated": 249
+        },
+        "B2": {
+          "calls": 415,
+          "exposed": 249,
+          "first_correct": 83,
+          "first_pass": 83,
+          "independent": 249,
+          "median_storage_bytes": 43299,
+          "n": 249,
+          "refresh": 166,
+          "reopen_correct": 249,
+          "success": 249,
+          "tokens": 90401,
+          "unrelated": 249
+        },
+        "B3": {
+          "calls": 249,
+          "exposed": 249,
+          "first_correct": 249,
+          "first_pass": 249,
+          "independent": 249,
+          "median_storage_bytes": 109322,
+          "n": 249,
+          "refresh": 0,
+          "reopen_correct": 249,
+          "success": 249,
+          "tokens": 50211,
+          "unrelated": 249
+        }
+      },
+      "graph_pp": 0.201,
+      "interaction_pp": -0.402,
+      "label_pp": 0.201,
+      "pairs": {
+        "B1-B0": {
+          "delta_pp": 0.402,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 1
+        },
+        "B2-B0": {
+          "delta_pp": 0.402,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 1
+        },
+        "B3-B0": {
+          "delta_pp": 0.402,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 1
+        },
+        "B3-B1": {
+          "delta_pp": 0.0,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 0
+        },
+        "B3-B2": {
+          "delta_pp": 0.0,
+          "losses": 0,
+          "p": 1.0,
+          "wins": 0
+        }
+      },
+      "tasks": 83
+    },
+    "scored": 1328
+  }
+}

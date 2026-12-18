@@ -1,0 +1,25 @@
+{
+  "status": "invalid_environment",
+  "preflight": {
+    "snapshot": {
+      "ok": false,
+      "init_state_matches": 0
+    },
+    "owncloud_configured": {
+      "ok": false
+    },
+    "owncloud": {
+      "ok": false,
+      "status": null,
+      "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+    },
+    "upstream": {
+      "ok": true,
+      "revision": "a05b8bd04629e19a9a06bf04f8e0c5b53549d16c"
+    }
+  },
+  "entered_viewer": false,
+  "download_candidates": [],
+  "trace": [],
+  "agent_action_history_length": 0
+}

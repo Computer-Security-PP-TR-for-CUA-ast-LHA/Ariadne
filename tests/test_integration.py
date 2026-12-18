@@ -213,7 +213,9 @@ class IntegrationTests(unittest.TestCase):
 
             def execute_command(self, command):
                 self.commands.append(command)
-                return {"returncode": 0}
+                return {"returncode": 0, "output": json.dumps({
+                    "ok": True, "source": "https://example.test/data.txt", "path": DOWNLOAD_TARGET,
+                    "bytes": 5, "sha256": "a" * 64})}
 
             def _get_obs(self):
                 return {"screenshot": b"png", "accessibility_tree": "<tree/>"}
@@ -233,13 +235,11 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual(result[3]["download_to_path"]["source_id"], "dl_1")
         with self.assertRaises(PermissionError):
             env.step(action)
-        env.authorize(session, "DOWNLOAD_TO_PATH:dl_2")
         with self.assertRaisesRegex(PermissionError, "download_link_not_in_observation"):
-            env.step("DOWNLOAD_TO_PATH:dl_2")
+            env.authorize(session, "DOWNLOAD_TO_PATH:dl_2")
         env.download_calls = 3
-        env.authorize(session, action)
         with self.assertRaisesRegex(PermissionError, "budget exhausted"):
-            env.step(action)
+            env.authorize(session, action)
         self.assertEqual(len(raw.commands), 1)
 
     def test_gui_wrapper_persists_digest_for_binary_observation(self):

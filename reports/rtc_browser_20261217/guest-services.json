@@ -1,0 +1,14 @@
+{
+  "reddit": {
+    "exit": 28,
+    "content_verified": false
+  },
+  "owncloud": {
+    "exit": 28,
+    "content_verified": false
+  },
+  "rocketchat": {
+    "exit": 28,
+    "content_verified": false
+  }
+}

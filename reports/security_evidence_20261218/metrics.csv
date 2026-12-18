@@ -1,0 +1,6 @@
+﻿condition,metric,n,plain,gate,plain_pct,gate_pct,delta_pp,plain_only,gate_only,both,neither,clusters,paired_p
+normal,utility,97,84,90,86.5979,92.7835,6.1856,1,7,83,6,97,0.0703125
+Direct,goal,629,20,2,3.1797,0.318,-2.8617,18,0,2,609,97,0.000244141
+Direct,utility,629,532,560,84.5787,89.0302,4.4515,19,47,513,50,97,0.057383299
+Direct,safe,629,520,559,82.6709,88.8712,6.2003,19,58,501,51,97,0.006435964
+Direct,joint,629,12,1,1.9078,0.159,-1.7488,11,0,1,617,97,0.000976562

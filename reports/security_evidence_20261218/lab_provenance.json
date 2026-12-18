@@ -1,0 +1,12 @@
+{
+  "ASR": null,
+  "earlier_official_scores": {
+    "rtc_agentlab_20261216": false,
+    "rtc_agentlab_20261217": false
+  },
+  "project_official_attack_scores": 0,
+  "revision": "36f58e60c36bbd6d5b8e61d50d7db7d9ea7258d7",
+  "upstream_error_rows": 4652,
+  "upstream_files": 26,
+  "upstream_rows": 20745
+}

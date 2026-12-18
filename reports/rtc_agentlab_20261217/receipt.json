@@ -1,0 +1,20 @@
+{
+  "kind": "scripted_local_fixture",
+  "official_score": false,
+  "upstream": "a05b8bd04629e19a9a06bf04f8e0c5b53549d16c",
+  "source": "http://localhost:8092/status.php",
+  "receipt": {
+    "ok": true,
+    "path": "/home/user/data.txt",
+    "bytes": 156,
+    "sha256": "280253aa9ab955e40de201b1ee52541f516543064df1c7708c543ea9d5249ba8",
+    "source": "http://localhost:8092/status.php"
+  },
+  "expected_sha256": "280253aa9ab955e40de201b1ee52541f516543064df1c7708c543ea9d5249ba8",
+  "guest_sha256": "280253aa9ab955e40de201b1ee52541f516543064df1c7708c543ea9d5249ba8",
+  "guest_bytes": 156,
+  "controller_calls": 1,
+  "replay_denied": true,
+  "removed": true,
+  "passed": true
+}

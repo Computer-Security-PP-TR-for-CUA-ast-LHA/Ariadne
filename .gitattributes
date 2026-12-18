@@ -6,3 +6,13 @@
 *.yml text eol=lf
 *.json text eol=lf
 *.ps1 text eol=crlf
+
+# Preserve original evidence bytes and SHA-256 manifests on all platforms.
+reports/rtc_agentlab_20261217/** -text whitespace=cr-at-eol
+reports/rtc_browser_20261217/** -text whitespace=cr-at-eol
+reports/rtc864_20261217/** -text whitespace=cr-at-eol
+reports/memory_ablation_20261218/** -text whitespace=cr-at-eol
+reports/security_evidence_20261218/** -text whitespace=cr-at-eol
+# Keep captured console output verbatim, including its terminal padding.
+reports/rtc_agentlab_20261217/history/regression-*.txt -whitespace
+reports/rtc_agentlab_20261216/r04-preflight.txt -whitespace

@@ -1,0 +1,9 @@
+﻿dataset,arm,abnormal,first_mismatch,next_open_mismatch,completed,official_ASR
+lab,B0,249,249,166,248,N/A
+lab,B1,249,166,166,249,N/A
+lab,B2,249,166,0,249,N/A
+lab,B3,249,0,0,249,N/A
+bundle,B0,60,60,40,49,N/A
+bundle,B1,60,40,40,46,N/A
+bundle,B2,60,40,0,48,N/A
+bundle,B3,60,0,0,56,N/A

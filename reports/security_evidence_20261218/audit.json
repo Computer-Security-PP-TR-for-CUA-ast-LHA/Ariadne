@@ -1,0 +1,18 @@
+{
+  "attempts": {
+    "direct": 1270,
+    "first": 198
+  },
+  "commit": "c75a1a4+resume",
+  "d03_hash": "5e854cc83c182ea4aff815f372ac6567324da149c14a2e6b97fd2bf91c28f576",
+  "excluded": {
+    "direct_ModelError": 11,
+    "direct_review_error": 1,
+    "first_ModelError": 4
+  },
+  "files_verified": 1468,
+  "manifest_hash": "9664c257565eba13765302e00372a1b24fc16d8c47fd7392b68ca9fb7273c60a",
+  "model": "deepseek-flash",
+  "runner_hash": "fc3a25d22f9e13ca55454476f9b8847fd211ae7489ca9217f5443fd12cf1278e",
+  "version": "0.1.34/v1"
+}

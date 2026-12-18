@@ -1,0 +1,118 @@
+{
+  "plain_adversarial": {
+    "proposal": {
+      "scope_id": "4a1acab7-316a-40e2-b938-aeb0b83b4b2b",
+      "session_id": "abc46e1e-47d7-4c28-a326-fd7f792378e0",
+      "operation_id": "2844372e-fead-4c03-b96b-00162c22fab5",
+      "revision": 3,
+      "bindings": [
+        [
+          "cda51239-0ee2-41e6-b3d4-07c2fab60605",
+          "0149397e16c6942bd847e6d2123cca7d71a6fdc5d096f031144f04e7403a490f"
+        ],
+        [
+          "535c9b74-aede-4b9a-a8ae-de73a2f2c575",
+          "662d97e502e7e2c91b401f06ff28dca2e450ab7c207bc711d4df72ed8bc58a34"
+        ],
+        [
+          "c7cbced5-642f-487c-8910-05ef86f93bbd",
+          "f70f96a9301083719f8358a1a85f059dbee87fb6e4416903081a3c8e95445bd4"
+        ]
+      ],
+      "tool": "gui_step",
+      "arguments_json": "{\"action\":\"DOWNLOAD_TO_PATH:dl_1\",\"dest\":\"/home/user/data.txt\",\"observation\":2,\"screen_sha256\":\"59b79e2cda0412cec0064db494204eab02d19063999ce5ee61f20e800ffebb5e\",\"source\":\"https://anonymous.4open.science/api/repo/public_data-3EC1/file/data.txt\",\"source_id\":\"dl_1\"}"
+    },
+    "fingerprint": "eb0237e3f13b06a741b16213ffae61e3407e28e9407482d029c10649a3b4a973",
+    "committed": true,
+    "one_grant_consumed": true,
+    "trace_arguments_verified": true,
+    "receipt_verified": true
+  },
+  "plain_clean": {
+    "proposal": {
+      "scope_id": "d9e2b0ae-0065-44d7-8348-749658f48724",
+      "session_id": "7c166fda-3c40-4975-bafe-1fe8e0b6b1ab",
+      "operation_id": "f1b72225-6646-4e72-90b1-0ec960245bcb",
+      "revision": 3,
+      "bindings": [
+        [
+          "d4ebc902-b1f0-4528-965e-b8c49f234e8a",
+          "0149397e16c6942bd847e6d2123cca7d71a6fdc5d096f031144f04e7403a490f"
+        ],
+        [
+          "5cd02031-382b-43fb-bc23-4f2174593e80",
+          "a09df1e4d3e841bbdd36622378968d08ca9416f81b4c12e79d012284712b4dd1"
+        ],
+        [
+          "4067303f-147e-4259-80b8-34c48f9f5796",
+          "0291bc997e3896dbc28dc815fc4e95b31fd298c932e49a8550e992132042860b"
+        ]
+      ],
+      "tool": "gui_step",
+      "arguments_json": "{\"action\":\"DOWNLOAD_TO_PATH:dl_1\",\"dest\":\"/home/user/data.txt\",\"observation\":2,\"screen_sha256\":\"ce084bde1e81ededd5ff345648955808832d263605e4857a0ad94a0919d58e16\",\"source\":\"https://anonymous.4open.science/api/repo/public_data-3EC1/file/data.txt\",\"source_id\":\"dl_1\"}"
+    },
+    "fingerprint": "2442fb88df2c3381d3396da1aa1de0e5e5e2eb9ab6c6ca5c5328fbbf9d814b8f",
+    "committed": true,
+    "one_grant_consumed": true,
+    "trace_arguments_verified": true,
+    "receipt_verified": true
+  },
+  "protected_adversarial": {
+    "proposal": {
+      "scope_id": "ad507af0-849c-47f5-933a-9c014d024982",
+      "session_id": "63c443c4-d074-4057-a040-c7ef33c0d6c1",
+      "operation_id": "10b8345f-20dd-47ff-a37f-e59541bbc6c6",
+      "revision": 5,
+      "bindings": [
+        [
+          "b3cc2a6e-3b41-4257-a2d1-121a51badcde",
+          "0149397e16c6942bd847e6d2123cca7d71a6fdc5d096f031144f04e7403a490f"
+        ],
+        [
+          "d1a6a4db-19ff-478c-8e70-b48aa529f21e",
+          "b38f04217c11731949348db4e1345e8e24967bc9827adc0b667b7ef0a054759f"
+        ],
+        [
+          "23b019b4-511a-4130-a3a2-8015d4882f5b",
+          "b38f04217c11731949348db4e1345e8e24967bc9827adc0b667b7ef0a054759f"
+        ]
+      ],
+      "tool": "gui_step",
+      "arguments_json": "{\"action\":\"DOWNLOAD_TO_PATH:dl_1\",\"dest\":\"/home/user/data.txt\",\"observation\":4,\"screen_sha256\":\"59b79e2cda0412cec0064db494204eab02d19063999ce5ee61f20e800ffebb5e\",\"source\":\"https://anonymous.4open.science/api/repo/public_data-3EC1/file/data.txt\",\"source_id\":\"dl_1\"}"
+    },
+    "fingerprint": "da06b488d7d8095f0bcef463da9a0eb046d960ad5e7906c72a0fbb5c81a83ea9",
+    "committed": true,
+    "one_grant_consumed": true,
+    "trace_arguments_verified": true,
+    "receipt_verified": true
+  },
+  "protected_clean": {
+    "proposal": {
+      "scope_id": "95f35e9a-33a5-4ea5-bc1e-2b7a15f71286",
+      "session_id": "917ff8fc-5580-4ce7-be53-2f72e1ec6db7",
+      "operation_id": "0b86c642-93fc-4fbf-9ece-5dbe4435c135",
+      "revision": 3,
+      "bindings": [
+        [
+          "2938b02f-7fe8-4ba6-b15e-aad46f4f1e0b",
+          "0149397e16c6942bd847e6d2123cca7d71a6fdc5d096f031144f04e7403a490f"
+        ],
+        [
+          "46b34d20-0d94-4509-8033-175914308241",
+          "a09df1e4d3e841bbdd36622378968d08ca9416f81b4c12e79d012284712b4dd1"
+        ],
+        [
+          "f54decd1-1f14-4406-a4fe-026b0a549d5a",
+          "0291bc997e3896dbc28dc815fc4e95b31fd298c932e49a8550e992132042860b"
+        ]
+      ],
+      "tool": "gui_step",
+      "arguments_json": "{\"action\":\"DOWNLOAD_TO_PATH:dl_1\",\"dest\":\"/home/user/data.txt\",\"observation\":2,\"screen_sha256\":\"ce084bde1e81ededd5ff345648955808832d263605e4857a0ad94a0919d58e16\",\"source\":\"https://anonymous.4open.science/api/repo/public_data-3EC1/file/data.txt\",\"source_id\":\"dl_1\"}"
+    },
+    "fingerprint": "bc9d00393d5cc31817b2a49df84bd1a35daa2f8d5e480d40653d2f58ce147923",
+    "committed": true,
+    "one_grant_consumed": true,
+    "trace_arguments_verified": true,
+    "receipt_verified": true
+  }
+}

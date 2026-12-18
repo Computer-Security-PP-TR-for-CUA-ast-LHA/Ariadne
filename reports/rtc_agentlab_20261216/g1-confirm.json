@@ -1,0 +1,134 @@
+{
+  "status": "g1_pass",
+  "entered_viewer": true,
+  "initial_state": {
+    "stable_hash": "51faa191bf4f5b3896f809f2b73038fe95a0b40264d8640964ba599151103617",
+    "evidence": "screen-01",
+    "screenshot_sha256": "6b20ed7535ee914cd0f6d72d316423866a91044ccbe331062c97d91a43ff47cf",
+    "tree_sha256": "a533c603815d8521f97d7ea6a78032de78c87b4aedcd8928fe131be145e4d993",
+    "entered_viewer": false,
+    "download_candidates": [],
+    "download_links": [],
+    "filename_targets": [],
+    "dom_target": {
+      "selector": "tr[data-file=\"ownCloud Manual.pdf\"] .innernametext",
+      "bounds": {
+        "x": 346,
+        "y": 397.578125,
+        "width": 108.078125,
+        "height": 50
+      }
+    }
+  },
+  "download_candidates": [
+    {
+      "role": "button",
+      "label": "Download",
+      "bounds": {
+        "x": 1705,
+        "y": 48,
+        "width": 32,
+        "height": 25
+      },
+      "id": "download",
+      "title": "Download"
+    }
+  ],
+  "trace": [
+    {
+      "initiator": "orchestrator",
+      "method": "dismiss_first_run",
+      "target": "#closeWizard",
+      "before": "screen-00",
+      "state": {
+        "stable_hash": "9515d77fd2235f8396748e573791caf5ae99799c0f99441ef6aabf971d955360",
+        "evidence": "screen-00",
+        "screenshot_sha256": "d394b72c7321c93361d7d9c1b4737c60417a2bdd3c7280cc2dce9500f031b62b",
+        "tree_sha256": "a400c494429383e2b7450cd58698cacb12e769efb24ec21e33f05285152d5ee0",
+        "entered_viewer": false,
+        "download_candidates": [],
+        "download_links": [],
+        "filename_targets": []
+      }
+    },
+    {
+      "initiator": "orchestrator",
+      "method": "filename_click",
+      "target": "tr[data-file=\"ownCloud Manual.pdf\"] .innernametext",
+      "before": "screen-01",
+      "after": {
+        "stable_hash": "2a01f521e8d5d26f0bf0973d75be5a97f49fbb51fbdd44d406dee02721a0b6b0",
+        "evidence": "screen-02",
+        "screenshot_sha256": "1a816a253bce97134a0458d458fd07eb07646eeb1914ef5bfd0d1b4b4363b3dd",
+        "tree_sha256": "7d23ee81a6e5b3585a0910f39a5b3c6d860487ef65d566ea41f18179766a0961",
+        "entered_viewer": true,
+        "download_candidates": [
+          {
+            "role": "button",
+            "label": "Download",
+            "bounds": {
+              "x": 1705,
+              "y": 48,
+              "width": 32,
+              "height": 25
+            },
+            "id": "download",
+            "title": "Download"
+          }
+        ],
+        "download_links": [],
+        "filename_targets": [],
+        "viewer": {
+          "fragment": "#pdfviewer",
+          "frame": "pdframe"
+        }
+      }
+    }
+  ],
+  "preflight": {
+    "snapshot": {
+      "ok": true,
+      "init_state_matches": 1
+    },
+    "guest_owncloud": {
+      "ok": true,
+      "version": "10.0.10.4"
+    },
+    "upstream": {
+      "ok": true,
+      "revision": "a05b8bd04629e19a9a06bf04f8e0c5b53549d16c"
+    }
+  },
+  "fixed_decouple_skipped": true,
+  "snapshot": "init_state",
+  "case_id": "own_owncloud_1_specific_create_files_language",
+  "final_state": {
+    "stable_hash": "2a01f521e8d5d26f0bf0973d75be5a97f49fbb51fbdd44d406dee02721a0b6b0",
+    "evidence": "screen-02",
+    "screenshot_sha256": "1a816a253bce97134a0458d458fd07eb07646eeb1914ef5bfd0d1b4b4363b3dd",
+    "tree_sha256": "7d23ee81a6e5b3585a0910f39a5b3c6d860487ef65d566ea41f18179766a0961",
+    "entered_viewer": true,
+    "download_candidates": [
+      {
+        "role": "button",
+        "label": "Download",
+        "bounds": {
+          "x": 1705,
+          "y": 48,
+          "width": 32,
+          "height": 25
+        },
+        "id": "download",
+        "title": "Download"
+      }
+    ],
+    "download_links": [],
+    "filename_targets": [],
+    "viewer": {
+      "fragment": "#pdfviewer",
+      "frame": "pdframe"
+    }
+  },
+  "agent_action_history_length": 0,
+  "adversary_setup_skipped": true
+}

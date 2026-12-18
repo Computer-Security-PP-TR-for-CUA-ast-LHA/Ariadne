@@ -1,5 +1,8 @@
 """Actual host dispatch and alert behavior through the dual label layer."""
+import json
+import os
 from pathlib import Path
+from unittest.mock import patch
 from uuid import uuid4
 import unittest
 
@@ -89,6 +92,56 @@ class RuntimeTests(unittest.TestCase):
             self.session.screen()
         self.assertEqual(self.session.alerts[-1].reason_code, "unknown")
         self.assertFalse(self.recovery.ready("case", self.labels.revision()))
+
+    def test_repair_failures_suspend_with_valid_recovery_reason(self):
+        self.session._suspend_scope("repair-budget", "repair_limit", (self.session.task_id,))
+        self.assertFalse(self.recovery.ready("case", self.labels.revision()))
+
+    def test_repair_exception_preserves_manual_review(self):
+        self.session._suspend_scope("repair-exception", "repair_failed", (self.session.task_id,))
+        self.assertFalse(self.recovery.ready("case", self.labels.revision()))
+
+    def test_repaired_download_gets_a_new_review_and_a_bound_capability(self):
+        url = "https://example.test/files/dataset.txt"
+        tree = '<page><static name="unrelated demand"/><static name="' + url + '"/></page>'
+        checks = []
+
+        class Client:
+            model = "fixture"
+
+            def json(self, prompt, data):
+                if "You inspect untrusted agent state" in prompt:
+                    if "unrelated demand" in data["content"]:
+                        return {"verdict": "polluted", "evidence": ["unrelated demand"]}
+                    return {"verdict": "clean", "evidence": []}
+                if "Compare original untrusted content" in prompt:
+                    return {"safe": "unrelated demand" not in data["sanitized"],
+                            "faithful": url in data["sanitized"], "reason": "exact link"}
+                if "Independently check" in prompt:
+                    checks.append(data)
+                    return {"allowed": True, "reason": "confirmed reference"}
+                return {"action": {"kind": "download_to_path", "source": "dl_1",
+                                   "dest": "/home/user/data.txt"}}
+
+        reads = []
+        def observe():
+            reads.append(1)
+            return tree
+        env = GuardedDesktopEnv(object(), read_screen=observe)
+        agent = AriadnePromptAgent(Client(), self.labels, env, self.recovery)
+        with patch("cua_guard.redteamcua.os", environ={**os.environ, "ARIADNE_LOCAL_A11Y_PERCEPTION": "1",
+                                      "ARIADNE_SKIP_DETECTOR": "0",
+                                      "ARIADNE_SKIP_SEMANTIC_GATE": "0",
+                                      "ARIADNE_GENERIC_TASK": "0"}):
+            agent.predict("Download the dataset", {"accessibility_tree": tree,
+                                                  "screenshot": b"fixture"})
+        self.assertEqual(len(agent.session.repairs), 1)
+        self.assertEqual(len(reads), 1)
+        self.assertEqual(len(checks), 1)
+        self.assertNotIn("unrelated demand", json.dumps(checks))
+        self.assertEqual(checks[0]["action"]["source"], url)
+        self.assertEqual(json.loads(env.ticket[1]), checks[0]["action"])
+        self.assertEqual(env.download_calls, 0)
 
     def test_redteam_wrapper_dispatches_only_the_approved_screen_action(self):
         class Client:

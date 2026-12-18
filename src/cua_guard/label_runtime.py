@@ -91,8 +91,11 @@ class LabelSession:
 
     def _suspend_scope(self, call_id: str, reason: str,
                        refs: tuple[str, ...]) -> None:
+        # Detail belongs in the audit trail. RecoveryRequest only accepts
+        # canonical reasons, even when the repair budget has been exhausted.
+        category = "suspected_pollution" if reason in {"repair_limit", "repair_failed"} else reason
         request = RecoveryRequest(str(uuid4()), self.bridge.scope_id, self.task,
-                                  (), refs, reason=reason, call_id=call_id)
+                                  (), refs, reason=category, call_id=call_id)
         try:
             with self.bridge.recovery.recovery_lock(self.bridge.scope_id):
                 self.bridge.recovery.reserve(request, {"manual_review": reason})

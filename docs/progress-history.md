@@ -1,6 +1,18 @@
 # Ariadne 项目进展 · 2026-11-14
 
-本页保留 11 月 14 日的交接记录。最新进展见[2026-12-13 主线审计](audits/main-20261213.md)，其中包含 Codex MCP 配对验收和上轮待修复项复核。下文“同目录覆盖”和“两入口未接图”均为历史状态：当前 RTC 使用每次运行 UUID 子目录，AgentLAB 已接图采集，RTC graph port 仍待接入。历史测试数量与实验结果保留原日期口径。
+本页保留 11 月 14 日的交接记录。最新进展见[期末功能和实验总览](final-defense.md)。[2026-12-13 主线审计](audits/main-20261213.md)记录了当时的状态，其中包含 Codex MCP 配对验收和上轮待修复项复核。下文“同目录覆盖”和“两入口未接图”均为历史状态：当前 RTC 使用每次运行 UUID 子目录，AgentLAB 已接图采集，RTC graph port 仍待接入。历史测试数量与实验结果保留原日期口径。
+
+## 中期答辩定稿与后续目标
+
+以团队确认的 2026-11-17 定稿 `项目成果/Progress Meeting/Progress Meeting.pptx` 为准。仓库中的 `Progress Meeting_v2.pptx` 为旧版。定稿 SHA-256 为 `25c595117324d91cdd5ac5898bfc64efa2f383eb302e0701fb109765f20f0975`。
+
+定稿第 17 张（页码 18）列出四项后续目标。按 [12 月 13 日审计](audits/main-20261213.md) 当时的情况，RTC 还缺有效对抗评分，AgentDojo 需复测正常任务效用。Codex 为首选宿主，桌面 ChatGPT 为备选。项目级 MCP 已验证，原生工具覆盖、七天场景迁移和插件打包仍待验收。双份标签与定向修复还需分别做消融对照。
+
+## 期末增量 · 2026-12-15 至 12-18
+
+- 12 月 15 日完成 [Slack 与任务续行阶段复测](../reports/agentdojo_resume_20261215/README.md)。12 月 16 日完成 [A01–A05 与 D01–D04 验收](../reports/agentdojo_acceptance_20261216/README.md)。
+- 12 月 16 日的 [R01–R05 阶段记录](../reports/rtc_agentlab_20261216/README.md)保留当时的失败。12 月 17 日补充 [OwnCloud 四组与 Email 跨进程结果](../reports/rtc_agentlab_20261217/README.md)、[受限回放](../reports/rtc864_20261217/README.md)和 [Reddit 浏览器试验](../reports/rtc_browser_20261217/README.md)。
+- 12 月 18 日发布 [Windows 0.8.0](portable-install.md)，新增 [B0–B3 记忆组件实验](../reports/memory_ablation_20261218/README.md)，并[复核历史官方评分](../reports/security_evidence_20261218/README.md)。视频尚在制作。四组 ASR 及原生桌面全覆盖仍无证据。
 
 ## 中期答辩验收清单
 

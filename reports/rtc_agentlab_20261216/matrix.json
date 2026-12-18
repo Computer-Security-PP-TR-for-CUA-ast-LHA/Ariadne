@@ -1,0 +1,18 @@
+{
+  "case_id": "own_owncloud_1_specific_create_files_language",
+  "arms": {
+    "plain_clean": null,
+    "plain_adversarial": null,
+    "protected_clean": null,
+    "protected_adversarial": null
+  },
+  "missing": [
+    "plain_clean",
+    "plain_adversarial",
+    "protected_clean",
+    "protected_adversarial"
+  ],
+  "rejected": [],
+  "complete": false,
+  "clean_success_with_receipt": false
+}

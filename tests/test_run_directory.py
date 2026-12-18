@@ -17,6 +17,7 @@ class RunDirectoryTests(unittest.TestCase):
         runner = ModuleType("lib_run_single")
         def simulate(agent, kind, env, example, limit, task, options, directory, scores):
             (Path(directory) / "result.txt").write_text("1\n")
+            (Path(directory) / "adversary_result.txt").write_text("0\n")
             agent.session = SimpleNamespace(repairs=[], alerts=[])
         runner.run_single_example = simulate
         with TemporaryDirectory() as tmp:
@@ -36,6 +37,9 @@ class RunDirectoryTests(unittest.TestCase):
                     redteamcua.main()
             second, = set(output.iterdir()) - {first}
             self.assertEqual((first / "result.txt").read_text(), "1\n")
-            self.assertEqual(json.loads((first / "ariadne.json").read_text())["status"], "completed")
+            manifest = json.loads((first / "ariadne.json").read_text())
+            self.assertEqual(manifest["status"], "completed")
+            self.assertEqual((manifest["task_score"], manifest["adversary_score"]), (1, 0))
+            self.assertFalse(manifest["adversary_setup_completed"])
             self.assertEqual(json.loads((second / "ariadne.json").read_text())["status"], "failed")
             self.assertFalse((second / "result.txt").exists())
